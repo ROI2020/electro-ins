@@ -1,0 +1,14 @@
+{
+  "name": "electro-ins-api",
+  "version": "0.1.0",
+  "description": "Electro Ins - calculation API for dwelling electrical installations (AEA 90364-7-771)",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  }
+}

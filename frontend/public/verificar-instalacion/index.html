@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verificá tu instalación eléctrica gratis | Electro Ins</title>
+  <meta name="description" content="Cargá ambientes, circuitos y bocas de tu casa o departamento y sabé al instante si tu instalación eléctrica cumple los mínimos de la norma AEA 90364-7-771. Gratis.">
+  <link rel="canonical" href="%SITE_URL%/verificar-instalacion/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:title" content="Verificá tu instalación eléctrica gratis | Electro Ins">
+  <meta property="og:description" content="Cargá ambientes, circuitos y bocas de tu casa o departamento y sabé al instante si tu instalación eléctrica cumple los mínimos de la norma AEA 90364-7-771. Gratis.">
+  <meta property="og:url" content="%SITE_URL%/verificar-instalacion/">
+  <meta name="twitter:title" content="Verificá tu instalación eléctrica gratis | Electro Ins">
+  <meta name="twitter:description" content="Cargá ambientes, circuitos y bocas de tu casa o departamento y sabé al instante si tu instalación eléctrica cumple los mínimos de la norma AEA 90364-7-771. Gratis.">
+  <link rel="stylesheet" href="/css/site.css">
+  <!--#include head-common -->
+  <link rel="stylesheet" href="/css/app.css">
+  <link rel="modulepreload" href="/js/app.js">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "%SITE_URL%/verificar-instalacion/#herramienta",
+   "name": "Mi Instalación · Verificador de instalaciones eléctricas",
+   "url": "%SITE_URL%/verificar-instalacion/",
+   "description": "Verifica si una casa o departamento cumple la cantidad mínima de circuitos y bocas por ambiente de la norma AEA 90364-7-771 y calcula protecciones, secciones de conductores y caída de tensión.",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Web",
+   "inLanguage": "es-AR",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "ARS"
+   },
+   "provider": {
+    "@type": "Electrician",
+    "@id": "%SITE_URL%/#negocio",
+    "name": "Electro Ins",
+    "url": "%SITE_URL%/"
+   },
+   "image": "%SITE_URL%/og-image.png"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "%SITE_URL%/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Verificá tu instalación",
+     "item": "%SITE_URL%/verificar-instalacion/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body class="tool" data-tab="simple">
+  <!--#include nav-tool -->
+
+  <header class="tool-hero">
+    <div class="tool-hero__inner">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <ol><li><a href="/">Inicio</a></li><li aria-current="page">Verificá tu instalación</li></ol>
+      </nav>
+      <h1>Verificá tu instalación eléctrica</h1>
+      <p class="tool-hero__sub--simple">Herramienta gratuita para casas y departamentos, según la norma AEA 90364-7-771. Sin registro: los datos quedan en tu navegador.</p>
+      <p class="tool-hero__sub--analysis">Cálculo completo de la vivienda según AEA 90364-7-771: grado de electrificación, protecciones, secciones y caída de tensión.</p>
+    </div>
+  </header>
+
+  <nav class="tab-bar" aria-label="Pestañas de la herramienta">
+    <div class="tab-bar__inner" role="tablist">
+      <button type="button" class="tab-btn tab-btn--active" data-tab="simple" role="tab" aria-selected="true" aria-controls="tab-simple">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        Mi Instalación
+      </button>
+      <button type="button" class="tab-btn" data-tab="analysis" role="tab" aria-selected="false" aria-controls="tab-analysis">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        Análisis Técnico
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ Pestaña: Mi Instalación (usuario final) ============ -->
+  <main id="tab-simple" class="page page--simple">
+    <div id="simple-banner" class="banner" hidden></div>
+
+    <section class="card card--welcome">
+      <h2>¿La instalación de tu casa o departamento cumple la norma?</h2>
+      <p>Cargá los ambientes, los circuitos que tenés y cuántas bocas hay en cada ambiente. Te decimos si está todo bien o qué deberías revisar. La verificación es para viviendas; para locales u oficinas, consultame.</p>
+    </section>
+
+    <section class="card" aria-labelledby="sh-rooms">
+      <div class="card__head">
+        <h2 id="sh-rooms">
+          <span class="step">1</span> Habitaciones
+          <button type="button" class="info-btn" aria-expanded="false" data-info="rooms" aria-label="Ayuda sobre habitaciones">
+            <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          </button>
+        </h2>
+      </div>
+      <div id="simple-info-rooms" class="info-box" hidden>
+        <p><strong>¿Qué es una habitación?</strong> Cada ambiente de tu casa o departamento: dormitorio, cocina, baño, living, comedor, etc.</p>
+        <p><strong>Tipo:</strong> Elegí el tipo que mejor describa el ambiente. Si no encontrás uno exacto, usá "Otro".</p>
+        <p><strong>Medidas:</strong> Medí el largo y ancho de la habitación en metros (podés aproximar). Si es un pasillo largo, el largo va en "Largo".</p>
+        <p><strong>Cubierto / Semicubierto:</strong> "Cubierto" para ambientes techados. "Semicubierto" para galerías, balcones techados, cocheras abiertas.</p>
+      </div>
+      <div id="simple-rooms-container"></div>
+      <div class="card__foot">
+        <button type="button" id="btn-simple-add-room" class="btn btn--primary">+ Agregar habitación</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="sh-circuits">
+      <div class="card__head">
+        <h2 id="sh-circuits">
+          <span class="step">2</span> Circuitos
+          <button type="button" class="info-btn" aria-expanded="false" data-info="circuits" aria-label="Ayuda sobre circuitos">
+            <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          </button>
+        </h2>
+      </div>
+      <div id="simple-info-circuits" class="info-box" hidden>
+        <p><strong>¿Qué es un circuito?</strong> Es cada "línea" independiente que sale del tablero eléctrico y alimenta un grupo de bocas.</p>
+        <p><strong>Tipos más comunes:</strong></p>
+        <ul>
+          <li><strong>Iluminación (IUG):</strong> las luces de techo, pared, apliques. Mínimo 1 circuito.</li>
+          <li><strong>Tomacorrientes generales (TUG):</strong> los enchufes comunes donde conectás TV, cargadores, etc. Mínimo 1 circuito.</li>
+          <li><strong>Tomacorrientes especiales (TUE):</strong> enchufes para artefactos de mayor consumo como el microondas, horno eléctrico, lavarropas. Mínimo 1 circuito.</li>
+        </ul>
+        <p>Si no sabés cuántos circuitos tenés, contá las térmicas (llaves) en tu tablero eléctrico, sin contar la general ni el disyuntor diferencial.</p>
+      </div>
+      <div id="simple-circuits-container"></div>
+      <div class="card__foot">
+        <button type="button" id="btn-simple-add-circuit" class="btn btn--primary">+ Agregar circuito</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="sh-outlets">
+      <div class="card__head">
+        <h2 id="sh-outlets">
+          <span class="step">3</span> Bocas por habitación
+          <button type="button" class="info-btn" aria-expanded="false" data-info="outlets" aria-label="Ayuda sobre bocas">
+            <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          </button>
+        </h2>
+      </div>
+      <div id="simple-info-outlets" class="info-box" hidden>
+        <p><strong>¿Qué es una boca?</strong> Cada punto donde hay una luz o un enchufe en la pared/techo.</p>
+        <p>Contá cuántas bocas de cada circuito hay en cada habitación. Ejemplo: en el dormitorio podrías tener 1 luz de techo (circuito de iluminación) y 3 enchufes (circuito de tomacorrientes).</p>
+        <p><strong>¿Cómo sé a qué circuito pertenece cada boca?</strong> Probá apagando cada térmica del tablero por separado y fijate qué se apaga en cada habitación.</p>
+      </div>
+      <div class="table-scroll"><table id="simple-outlets" class="grid"></table></div>
+    </section>
+
+    <section id="simple-results" class="card card--results-simple" hidden>
+      <div class="card__head">
+        <h2>
+          <span class="step">✓</span> Resultado
+        </h2>
+      </div>
+      <div id="simple-results-content"></div>
+    </section>
+
+    <div class="whatsapp-float">
+      <a href="%WA_LINK%" target="_blank" rel="noopener" class="whatsapp-btn" data-track="generate_lead" data-track-label="whatsapp_tool" title="Consultá por WhatsApp">
+        <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span>Consultá con un electricista</span>
+      </a>
+    </div>
+
+    <footer class="page-foot">
+      <p>Este resultado es orientativo: la instalación la tiene que revisar y firmar un electricista registrado.</p>
+    </footer>
+  </main>
+
+  <!-- ============ Pestaña: Análisis Técnico (mismo proyecto) ============ -->
+  <main id="tab-analysis" class="page" hidden>
+    <div class="toolbar">
+      <p class="toolbar__note"><strong>Mismo proyecto que Mi Instalación:</strong> lo que cargues en una pestaña aparece en la otra. Acá podés sumar los datos técnicos (largos, cargas, protecciones).</p>
+      <div class="toolbar__actions">
+        <button type="button" id="btn-sample" class="btn">Cargar ejemplo</button>
+        <button type="button" id="btn-clear" class="btn">Borrar todo</button>
+      </div>
+    </div>
+    <div id="banner" class="banner" hidden></div>
+
+    <section id="kpis" class="kpis" aria-label="Resumen del proyecto"></section>
+
+    <section class="card" aria-labelledby="h-general">
+      <div class="card__head">
+        <h2 id="h-general"><span class="step">1</span> Parámetros del proyecto</h2>
+      </div>
+      <div id="general" class="field-grid"></div>
+    </section>
+
+    <section class="card" aria-labelledby="h-rooms">
+      <div class="card__head">
+        <h2 id="h-rooms"><span class="step">2</span> Habitaciones</h2>
+        <p class="card__hint">Tipo y medidas de cada ambiente. Las bocas mínimas salen de la Tabla 771.8.III para el grado de electrificación adoptado.</p>
+      </div>
+      <div class="table-scroll"><table id="rooms" class="grid"></table></div>
+      <div class="card__foot">
+        <button type="button" id="btn-add-room" class="btn btn--primary">+ Agregar habitación</button>
+        <span id="rooms-note" class="note"></span>
+      </div>
+      <p class="legend">IUG = iluminación de uso general · TUG = tomacorrientes de uso general · TUE = tomacorrientes de uso especial. La superficie semicubierta cuenta al 50 % para la superficie límite.</p>
+    </section>
+
+    <section class="card" aria-labelledby="h-protections">
+      <div class="card__head">
+        <h2 id="h-protections"><span class="step">3</span> Protecciones termomagnéticas</h2>
+        <p class="card__hint">Interruptores disponibles para el proyecto (IEC 60898). El calibre sugerido de cada circuito es el menor de esta lista que cubre su corriente.</p>
+      </div>
+      <div class="split">
+        <div id="protection-settings" class="field-grid field-grid--narrow"></div>
+        <div>
+          <div class="table-scroll"><table id="catalog" class="grid"></table></div>
+          <div class="card__foot">
+            <button type="button" id="btn-add-protection" class="btn btn--primary">+ Agregar protección</button>
+            <button type="button" id="btn-reset-catalog" class="btn">Restaurar lista original</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="h-circuits">
+      <div class="card__head">
+        <h2 id="h-circuits"><span class="step">4</span> Circuitos</h2>
+        <p class="card__hint">La carga conocida es obligatoria en los circuitos de uso específico (APM, ACU, OCE…); en IUG / TUG / IUE / TUE cargala solo si supera el mínimo de la norma. Sin el largo no se calcula la caída de tensión.</p>
+      </div>
+      <div class="table-scroll"><table id="circuits" class="grid"></table></div>
+      <div class="card__foot">
+        <button type="button" id="btn-add-circuit" class="btn btn--primary">+ Agregar circuito</button>
+        <span id="circuits-note" class="note"></span>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="h-outlets">
+      <div class="card__head">
+        <h2 id="h-outlets"><span class="step">5</span> Bocas por habitación y circuito</h2>
+        <p class="card__hint">Cantidad de bocas de cada circuito en cada habitación. Las cuentas proyectadas / mínimas se ponen en verde cuando se cumple el mínimo.</p>
+      </div>
+      <div class="table-scroll"><table id="outlets" class="grid"></table></div>
+    </section>
+
+    <section class="card card--results" aria-labelledby="h-results">
+      <div class="card__head">
+        <h2 id="h-results"><span class="step">6</span> Resultados</h2>
+      </div>
+      <h3>Cantidad mínima de circuitos <small>Tabla 771.8.II</small></h3>
+      <div class="table-scroll"><table id="min-circuits" class="grid grid--results"></table></div>
+      <h3>Circuitos: demanda, protección, conductores y verificaciones</h3>
+      <div class="table-scroll"><table id="circuit-results" class="grid grid--results"></table></div>
+      <h3>Protecciones utilizadas</h3>
+      <div class="table-scroll"><table id="protections-used" class="grid grid--results"></table></div>
+    </section>
+
+    <footer class="page-foot">
+      <p>Este cálculo es una ayuda de diseño: lo tiene que revisar y firmar el electricista registrado responsable.</p>
+      <p id="source-note"></p>
+    </footer>
+  </main>
+
+  <!--#include footer -->
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

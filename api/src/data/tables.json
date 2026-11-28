@@ -1,0 +1,1423 @@
+{
+  "source": {
+    "workbook": "FR-13,17,18,19 y 20 - Calculadora AEA 771 v2 test.xlsx",
+    "standard": "Fuente: AEA 90364-7-771 Edición 2006 (archivo \"AEA 771 - C660-M572.pdf\" provisto por el usuario). Las celdas amarillas son editables.",
+    "ranges": {
+      "circuitTypes": "Tablas!A3:K13",
+      "grades": "Tablas!A19:J22",
+      "roomTypes": "Tablas!A27:C34",
+      "minPoints": "Tablas!A39:S74",
+      "conductors": "Tablas!A80:D91",
+      "k": "Tablas!G80",
+      "temperatureFactors": "Tablas!A96:B106",
+      "groupingFactors": "Tablas!A111:B113",
+      "breakerCatalog": "Tablas!A118:D129",
+      "rcdCatalog": "Tablas!A134:D138",
+      "letThroughEnergy": "Tablas!A143:E146",
+      "cableCatalog": "Tablas!A152:C163",
+      "parameters": "Tablas!C168:C173",
+      "defaults": "Carga!C6:D11",
+      "sampleRooms": "Carga!A32:M42"
+    }
+  },
+  "circuitTypes": [
+    {
+      "code": "IUG",
+      "useEs": "Uso general",
+      "designationEs": "Iluminación uso general",
+      "designationEn": "General-use lighting",
+      "category": "GENERAL",
+      "categoryEs": "General",
+      "maxOutlets": 15,
+      "maxBreakerRating": 16,
+      "minSection": 1.5,
+      "maxVoltageDropPct": 2,
+      "vaPerOutlet": 150,
+      "outletFactor": 0.66,
+      "fixedDemandVA": null
+    },
+    {
+      "code": "TUG",
+      "useEs": "Uso general",
+      "designationEs": "Tomacorriente uso general",
+      "designationEn": "General-use sockets",
+      "category": "GENERAL",
+      "categoryEs": "General",
+      "maxOutlets": 15,
+      "maxBreakerRating": 20,
+      "minSection": 2.5,
+      "maxVoltageDropPct": 2,
+      "vaPerOutlet": null,
+      "outletFactor": null,
+      "fixedDemandVA": 2200
+    },
+    {
+      "code": "IUE",
+      "useEs": "Uso especial",
+      "designationEs": "Iluminación uso especial",
+      "designationEn": "Special-use lighting",
+      "category": "SPECIAL",
+      "categoryEs": "Especial",
+      "maxOutlets": 12,
+      "maxBreakerRating": 32,
+      "minSection": 2.5,
+      "maxVoltageDropPct": 2,
+      "vaPerOutlet": 500,
+      "outletFactor": 0.66,
+      "fixedDemandVA": null
+    },
+    {
+      "code": "TUE",
+      "useEs": "Uso especial",
+      "designationEs": "Tomacorriente uso especial",
+      "designationEn": "Special-use sockets",
+      "category": "SPECIAL",
+      "categoryEs": "Especial",
+      "maxOutlets": 12,
+      "maxBreakerRating": 32,
+      "minSection": 2.5,
+      "maxVoltageDropPct": 2,
+      "vaPerOutlet": null,
+      "outletFactor": null,
+      "fixedDemandVA": 3300
+    },
+    {
+      "code": "MBTF",
+      "useEs": "Uso específico",
+      "designationEs": "Alimentación a fuentes de muy baja tensión funcional",
+      "designationEn": "Supply to functional extra-low-voltage sources",
+      "category": "SPECIFIC",
+      "categoryEs": "Específico",
+      "maxOutlets": 15,
+      "maxBreakerRating": 20,
+      "minSection": 1.5,
+      "maxVoltageDropPct": 2,
+      "vaPerOutlet": null,
+      "outletFactor": null,
+      "fixedDemandVA": null
+    },
+    {
+      "code": "APM",
+      "useEs": "Uso específico",
+      "designationEs": "Alimentación pequeños motores",
+      "designationEn": "Small motors supply",
+      "category": "SPECIFIC",
+      "categoryEs": "Específico",
+      "maxOutlets": 15,
+      "maxBreakerRating": 25,
+      "minSection": 2.5,
+      "maxVoltageDropPct": 4,
+      "vaPerOutlet": null,
+      "outletFactor": null,
+      "fixedDemandVA": null
+    },
+    {
+      "code": "ATE",
+      "useEs": "Uso específico",
+      "designationEs": "Alimentación tensión estabilizada",
+      "designationEn": "Stabilised-voltage supply",
+      "category": "SPECIFIC",
+      "categoryEs": "Específico",
+      "maxOutlets": 15,
+      "maxBreakerRating": null,
+      "minSection": 2.5,
+      "maxVoltageDropPct": 2,
+      "vaPerOutlet": null,
+      "outletFactor": null,
+      "fixedDemandVA": null
+    },
+    {
+      "code": "MBTS",
+      "useEs": "Uso específico",
+      "designationEs": "Circuito de muy baja tensión sin puesta a tierra",
+      "designationEn": "Extra-low-voltage circuit without earthing",
+      "category": "SPECIFIC",
+      "categoryEs": "Específico",
+      "maxOutlets": null,
+      "maxBreakerRating": null,
+      "minSection": 2.5,
+      "maxVoltageDropPct": 2,
+      "vaPerOutlet": null,
+      "outletFactor": null,
+      "fixedDemandVA": null
+    },
+    {
+      "code": "ACU",
+      "useEs": "Uso específico",
+      "designationEs": "Alimentación carga única",
+      "designationEn": "Single-load supply",
+      "category": "SPECIFIC",
+      "categoryEs": "Específico",
+      "maxOutlets": null,
+      "maxBreakerRating": null,
+      "minSection": 2.5,
+      "maxVoltageDropPct": 2,
+      "vaPerOutlet": null,
+      "outletFactor": null,
+      "fixedDemandVA": null
+    },
+    {
+      "code": "ITE",
+      "useEs": "Uso específico",
+      "designationEs": "Iluminación trifásica específica",
+      "designationEn": "Specific three-phase lighting",
+      "category": "SPECIFIC",
+      "categoryEs": "Específico",
+      "maxOutlets": null,
+      "maxBreakerRating": null,
+      "minSection": 2.5,
+      "maxVoltageDropPct": 2,
+      "vaPerOutlet": null,
+      "outletFactor": null,
+      "fixedDemandVA": null
+    },
+    {
+      "code": "OCE",
+      "useEs": "Uso específico",
+      "designationEs": "Otros circuitos específicos",
+      "designationEn": "Other specific circuits",
+      "category": "SPECIFIC",
+      "categoryEs": "Específico",
+      "maxOutlets": null,
+      "maxBreakerRating": null,
+      "minSection": 2.5,
+      "maxVoltageDropPct": 2,
+      "vaPerOutlet": null,
+      "outletFactor": null,
+      "fixedDemandVA": null
+    }
+  ],
+  "grades": [
+    {
+      "index": 1,
+      "code": "MINIMO",
+      "nameEs": "Mínimo",
+      "nameEn": "Minimum",
+      "surfaceLabelEs": "Hasta 60 m²",
+      "maxArea": 60,
+      "maxDemandVA": 3700,
+      "simultaneityCoef": 1,
+      "minIUG": 1,
+      "minTUG": 1,
+      "minTUE": 0,
+      "minGeneralSpecial": 2,
+      "minTotal": 2
+    },
+    {
+      "index": 2,
+      "code": "MEDIO",
+      "nameEs": "Medio",
+      "nameEn": "Medium",
+      "surfaceLabelEs": "Más de 60 m² hasta 130 m²",
+      "maxArea": 130,
+      "maxDemandVA": 7000,
+      "simultaneityCoef": 0.9,
+      "minIUG": 1,
+      "minTUG": 1,
+      "minTUE": 0,
+      "minGeneralSpecial": 3,
+      "minTotal": 3
+    },
+    {
+      "index": 3,
+      "code": "ELEVADO",
+      "nameEs": "Elevado",
+      "nameEn": "High",
+      "surfaceLabelEs": "Más de 130 m² hasta 200 m²",
+      "maxArea": 200,
+      "maxDemandVA": 11000,
+      "simultaneityCoef": 0.8,
+      "minIUG": 2,
+      "minTUG": 2,
+      "minTUE": 1,
+      "minGeneralSpecial": 5,
+      "minTotal": 5
+    },
+    {
+      "index": 4,
+      "code": "SUPERIOR",
+      "nameEs": "Superior",
+      "nameEn": "Superior",
+      "surfaceLabelEs": "Más de 200 m²",
+      "maxArea": null,
+      "maxDemandVA": null,
+      "simultaneityCoef": 0.7,
+      "minIUG": 2,
+      "minTUG": 2,
+      "minTUE": 1,
+      "minGeneralSpecial": 5,
+      "minTotal": 6
+    }
+  ],
+  "roomTypes": [
+    {
+      "code": "SALA",
+      "nameEs": "Sala / Comedor / Estudio",
+      "nameEn": "Living / Dining room / Study",
+      "includesEs": "Sala de estar y comedor, escritorio, estudio, biblioteca o similares"
+    },
+    {
+      "code": "DOR",
+      "nameEs": "Dormitorio",
+      "nameEn": "Bedroom",
+      "includesEs": "Dormitorio (la categoría por superficie se asigna sola: <10, 10 a 36, >36 m²)"
+    },
+    {
+      "code": "COC",
+      "nameEs": "Cocina",
+      "nameEn": "Kitchen",
+      "includesEs": "Cocina"
+    },
+    {
+      "code": "BAN",
+      "nameEs": "Baño",
+      "nameEn": "Bathroom",
+      "includesEs": "Baño (para toilette ver 771.8.5 n)"
+    },
+    {
+      "code": "VES",
+      "nameEs": "Vestíbulo / Hall / Garaje / Galería",
+      "nameEn": "Vestibule / Hall / Garage / Gallery",
+      "includesEs": "Vestíbulo, garaje, hall, galería, vestidor, comedor diario o similares"
+    },
+    {
+      "code": "PAS",
+      "nameEs": "Pasillo / Balcón / Atrio",
+      "nameEn": "Corridor / Balcony / Atrium",
+      "includesEs": "Pasillo, balcones, atrios o similares"
+    },
+    {
+      "code": "LAV",
+      "nameEs": "Lavadero",
+      "nameEn": "Laundry room",
+      "includesEs": "Lavadero"
+    },
+    {
+      "code": "OTRO",
+      "nameEs": "Otro (sin mínimo)",
+      "nameEn": "Other (no minimum)",
+      "includesEs": "Ambientes o cargas sin puntos mínimos exigidos"
+    }
+  ],
+  "coverageOptions": [
+    {
+      "code": "COVERED",
+      "nameEs": "Cubierta",
+      "nameEn": "Covered"
+    },
+    {
+      "code": "SEMI_COVERED",
+      "nameEs": "Semicubierta",
+      "nameEn": "Semi-covered"
+    },
+    {
+      "code": "NOT_COUNTED",
+      "nameEs": "No computa",
+      "nameEn": "Not counted"
+    }
+  ],
+  "minPoints": [
+    {
+      "code": "SALA",
+      "grade": "MINIMO",
+      "roomEs": "Sala de estar y comedor, escritorio, estudio, biblioteca o similares",
+      "iugM2PerOutlet": 18,
+      "iugMPerOutlet": null,
+      "iugFixed": null,
+      "iugMin": 1,
+      "tugM2PerOutlet": 6,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": null,
+      "tugMin": 2,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca cada 18 m² de superficie o fracción (mínimo una)",
+      "tugTextEs": "Una boca cada 6 m² de superficie o fracción (mínimo dos)",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "SALA",
+      "grade": "MEDIO",
+      "roomEs": "Sala de estar y comedor, escritorio, estudio, biblioteca o similares",
+      "iugM2PerOutlet": 18,
+      "iugMPerOutlet": null,
+      "iugFixed": null,
+      "iugMin": 1,
+      "tugM2PerOutlet": 6,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": null,
+      "tugMin": 2,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca cada 18 m² de superficie o fracción (mínimo una)",
+      "tugTextEs": "Una boca cada 6 m² de superficie o fracción (mínimo dos)",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "SALA",
+      "grade": "ELEVADO",
+      "roomEs": "Sala de estar y comedor, escritorio, estudio, biblioteca o similares",
+      "iugM2PerOutlet": 18,
+      "iugMPerOutlet": null,
+      "iugFixed": null,
+      "iugMin": 1,
+      "tugM2PerOutlet": 6,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": null,
+      "tugMin": 2,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": 36,
+      "iugTextEs": "Una boca cada 18 m² de superficie o fracción (mínimo una)",
+      "tugTextEs": "Una boca cada 6 m² de superficie o fracción (mínimo dos)",
+      "tueTextEs": "Una boca si la superficie supera los 36 m²"
+    },
+    {
+      "code": "SALA",
+      "grade": "SUPERIOR",
+      "roomEs": "Sala de estar y comedor, escritorio, estudio, biblioteca o similares",
+      "iugM2PerOutlet": 18,
+      "iugMPerOutlet": null,
+      "iugFixed": null,
+      "iugMin": 1,
+      "tugM2PerOutlet": 6,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": null,
+      "tugMin": 2,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": 36,
+      "iugTextEs": "Una boca cada 18 m² de superficie o fracción (mínimo una)",
+      "tugTextEs": "Una boca cada 6 m² de superficie o fracción (mínimo dos)",
+      "tueTextEs": "Una boca si la superficie supera los 36 m²"
+    },
+    {
+      "code": "DOR-A",
+      "grade": "MINIMO",
+      "roomEs": "Dormitorio (superficie menor a 10 m²)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 2,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Dos bocas",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "DOR-A",
+      "grade": "MEDIO",
+      "roomEs": "Dormitorio (superficie menor a 10 m²)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 2,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Dos bocas",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "DOR-A",
+      "grade": "ELEVADO",
+      "roomEs": "Dormitorio (superficie menor a 10 m²)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 2,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Dos bocas",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "DOR-A",
+      "grade": "SUPERIOR",
+      "roomEs": "Dormitorio (superficie menor a 10 m²)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 2,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Dos bocas",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "DOR-B",
+      "grade": "MINIMO",
+      "roomEs": "Dormitorio (superficie igual o mayor a 10 m² hasta 36 m²)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 3,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Tres bocas",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "DOR-B",
+      "grade": "MEDIO",
+      "roomEs": "Dormitorio (superficie igual o mayor a 10 m² hasta 36 m²)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 3,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Tres bocas",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "DOR-B",
+      "grade": "ELEVADO",
+      "roomEs": "Dormitorio (superficie igual o mayor a 10 m² hasta 36 m²)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 3,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Tres bocas",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "DOR-B",
+      "grade": "SUPERIOR",
+      "roomEs": "Dormitorio (superficie igual o mayor a 10 m² hasta 36 m²)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 3,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Tres bocas",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "DOR-C",
+      "grade": "MINIMO",
+      "roomEs": "Dormitorio (superficie mayor a 36 m²) – Mínimo/Medio toman valores de Elevado (771.8.2.3 Nota 1)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 2,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 3,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": 1,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Dos bocas",
+      "tugTextEs": "Tres bocas",
+      "tueTextEs": "Una boca"
+    },
+    {
+      "code": "DOR-C",
+      "grade": "MEDIO",
+      "roomEs": "Dormitorio (superficie mayor a 36 m²) – Mínimo/Medio toman valores de Elevado (771.8.2.3 Nota 1)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 2,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 3,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": 1,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Dos bocas",
+      "tugTextEs": "Tres bocas",
+      "tueTextEs": "Una boca"
+    },
+    {
+      "code": "DOR-C",
+      "grade": "ELEVADO",
+      "roomEs": "Dormitorio (superficie mayor a 36 m²) – Mínimo/Medio toman valores de Elevado (771.8.2.3 Nota 1)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 2,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 3,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": 1,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Dos bocas",
+      "tugTextEs": "Tres bocas",
+      "tueTextEs": "Una boca"
+    },
+    {
+      "code": "DOR-C",
+      "grade": "SUPERIOR",
+      "roomEs": "Dormitorio (superficie mayor a 36 m²) – Mínimo/Medio toman valores de Elevado (771.8.2.3 Nota 1)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 2,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 3,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": 1,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Dos bocas",
+      "tugTextEs": "Tres bocas",
+      "tueTextEs": "Una boca"
+    },
+    {
+      "code": "COC",
+      "grade": "MINIMO",
+      "roomEs": "Cocina",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 3,
+      "tugMin": null,
+      "extraKitchenSockets": 2,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Tres bocas más dos tomacorrientes",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "COC",
+      "grade": "MEDIO",
+      "roomEs": "Cocina",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 2,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 3,
+      "tugMin": null,
+      "extraKitchenSockets": 2,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Dos bocas",
+      "tugTextEs": "Tres bocas más dos tomacorrientes",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "COC",
+      "grade": "ELEVADO",
+      "roomEs": "Cocina",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 2,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 3,
+      "tugMin": null,
+      "extraKitchenSockets": 3,
+      "tueFixed": 1,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Dos bocas",
+      "tugTextEs": "Tres bocas más tres tomacorrientes",
+      "tueTextEs": "Una boca"
+    },
+    {
+      "code": "COC",
+      "grade": "SUPERIOR",
+      "roomEs": "Cocina",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 2,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 4,
+      "tugMin": null,
+      "extraKitchenSockets": 3,
+      "tueFixed": 1,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Dos bocas",
+      "tugTextEs": "Cuatro bocas más tres tomacorrientes",
+      "tueTextEs": "Una boca"
+    },
+    {
+      "code": "BAN",
+      "grade": "MINIMO",
+      "roomEs": "Baño (para toilette ver 771.8.5 n)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 1,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Una boca",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "BAN",
+      "grade": "MEDIO",
+      "roomEs": "Baño (para toilette ver 771.8.5 n)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 1,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Una boca",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "BAN",
+      "grade": "ELEVADO",
+      "roomEs": "Baño (para toilette ver 771.8.5 n)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 1,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Una boca",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "BAN",
+      "grade": "SUPERIOR",
+      "roomEs": "Baño (para toilette ver 771.8.5 n)",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 1,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Una boca",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "VES",
+      "grade": "MINIMO",
+      "roomEs": "Vestíbulo, garaje, hall, galería, vestidor, comedor diario o similares",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 1,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Una boca",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "VES",
+      "grade": "MEDIO",
+      "roomEs": "Vestíbulo, garaje, hall, galería, vestidor, comedor diario o similares",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": 12,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": null,
+      "tugMin": 1,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Una boca cada 12 m² de superficie o fracción (mínimo una boca)",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "VES",
+      "grade": "ELEVADO",
+      "roomEs": "Vestíbulo, garaje, hall, galería, vestidor, comedor diario o similares",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": 12,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": null,
+      "tugMin": 1,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Una boca cada 12 m² de superficie o fracción (mínimo una boca)",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "VES",
+      "grade": "SUPERIOR",
+      "roomEs": "Vestíbulo, garaje, hall, galería, vestidor, comedor diario o similares",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": 12,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": null,
+      "tugMin": 1,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Una boca cada 12 m² de superficie o fracción (mínimo una boca)",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "PAS",
+      "grade": "MINIMO",
+      "roomEs": "Pasillo, balcones, atrios o similares",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": 5,
+      "iugFixed": null,
+      "iugMin": 1,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": null,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca por cada 5 m de longitud o fracción (mínimo una)",
+      "tugTextEs": "---",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "PAS",
+      "grade": "MEDIO",
+      "roomEs": "Pasillo, balcones, atrios o similares",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": 5,
+      "iugFixed": null,
+      "iugMin": 1,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": 5,
+      "tugMinLength": 2,
+      "tugFixed": null,
+      "tugMin": 1,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca por cada 5 m de longitud o fracción (mínimo una)",
+      "tugTextEs": "Una boca por cada 5 m de longitud o fracción (para pasillos de L > 2 m)",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "PAS",
+      "grade": "ELEVADO",
+      "roomEs": "Pasillo, balcones, atrios o similares",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": 5,
+      "iugFixed": null,
+      "iugMin": 1,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": 5,
+      "tugMinLength": 2,
+      "tugFixed": null,
+      "tugMin": 1,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca por cada 5 m de longitud o fracción (mínimo una)",
+      "tugTextEs": "Una boca por cada 5 m de longitud o fracción (para pasillos de L > 2 m)",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "PAS",
+      "grade": "SUPERIOR",
+      "roomEs": "Pasillo, balcones, atrios o similares",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": 5,
+      "iugFixed": null,
+      "iugMin": 1,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": 5,
+      "tugMinLength": 2,
+      "tugFixed": null,
+      "tugMin": 1,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca por cada 5 m de longitud o fracción (mínimo una)",
+      "tugTextEs": "Una boca por cada 5 m de longitud o fracción (para pasillos de L > 2 m)",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "LAV",
+      "grade": "MINIMO",
+      "roomEs": "Lavadero",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 1,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Una boca",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "LAV",
+      "grade": "MEDIO",
+      "roomEs": "Lavadero",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 2,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": null,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Dos bocas",
+      "tueTextEs": "---"
+    },
+    {
+      "code": "LAV",
+      "grade": "ELEVADO",
+      "roomEs": "Lavadero",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 2,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": 1,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Dos bocas",
+      "tueTextEs": "Una boca"
+    },
+    {
+      "code": "LAV",
+      "grade": "SUPERIOR",
+      "roomEs": "Lavadero",
+      "iugM2PerOutlet": null,
+      "iugMPerOutlet": null,
+      "iugFixed": 1,
+      "iugMin": null,
+      "tugM2PerOutlet": null,
+      "tugMPerOutlet": null,
+      "tugMinLength": null,
+      "tugFixed": 2,
+      "tugMin": null,
+      "extraKitchenSockets": null,
+      "tueFixed": 1,
+      "tueAreaThreshold": null,
+      "iugTextEs": "Una boca",
+      "tugTextEs": "Dos bocas",
+      "tueTextEs": "Una boca"
+    }
+  ],
+  "conductors": [
+    {
+      "section": 1.5,
+      "iz2": 15,
+      "iz3": 14,
+      "voltageDrop": 26
+    },
+    {
+      "section": 2.5,
+      "iz2": 21,
+      "iz3": 18,
+      "voltageDrop": 15
+    },
+    {
+      "section": 4,
+      "iz2": 28,
+      "iz3": 25,
+      "voltageDrop": 10
+    },
+    {
+      "section": 6,
+      "iz2": 36,
+      "iz3": 32,
+      "voltageDrop": 6.5
+    },
+    {
+      "section": 10,
+      "iz2": 50,
+      "iz3": 44,
+      "voltageDrop": 3.8
+    },
+    {
+      "section": 16,
+      "iz2": 66,
+      "iz3": 59,
+      "voltageDrop": 2.4
+    },
+    {
+      "section": 25,
+      "iz2": 88,
+      "iz3": 77,
+      "voltageDrop": 1.6
+    },
+    {
+      "section": 35,
+      "iz2": 109,
+      "iz3": 96,
+      "voltageDrop": 1.2
+    },
+    {
+      "section": 50,
+      "iz2": 131,
+      "iz3": 117,
+      "voltageDrop": 0.8
+    },
+    {
+      "section": 70,
+      "iz2": 167,
+      "iz3": 149,
+      "voltageDrop": 0.6
+    },
+    {
+      "section": 95,
+      "iz2": 202,
+      "iz3": 180,
+      "voltageDrop": 0.5
+    },
+    {
+      "section": 120,
+      "iz2": 234,
+      "iz3": 208,
+      "voltageDrop": 0.4
+    }
+  ],
+  "k": 115,
+  "temperatureFactors": [
+    {
+      "temp": 10,
+      "factor": 1.4
+    },
+    {
+      "temp": 15,
+      "factor": 1.34
+    },
+    {
+      "temp": 20,
+      "factor": 1.29
+    },
+    {
+      "temp": 25,
+      "factor": 1.22
+    },
+    {
+      "temp": 30,
+      "factor": 1.15
+    },
+    {
+      "temp": 35,
+      "factor": 1.08
+    },
+    {
+      "temp": 40,
+      "factor": 1
+    },
+    {
+      "temp": 45,
+      "factor": 0.91
+    },
+    {
+      "temp": 50,
+      "factor": 0.82
+    },
+    {
+      "temp": 55,
+      "factor": 0.7
+    },
+    {
+      "temp": 60,
+      "factor": 0.57
+    }
+  ],
+  "groupingFactors": [
+    {
+      "circuits": 1,
+      "factor": 1
+    },
+    {
+      "circuits": 2,
+      "factor": 0.8
+    },
+    {
+      "circuits": 3,
+      "factor": 0.7
+    }
+  ],
+  "breakerCatalog": [
+    {
+      "rating": 6,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": "SH202 L-C6"
+    },
+    {
+      "rating": 10,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": "SH202 L-C10"
+    },
+    {
+      "rating": 16,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": ""
+    },
+    {
+      "rating": 20,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": ""
+    },
+    {
+      "rating": 25,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": "SH202 L-C25"
+    },
+    {
+      "rating": 32,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": ""
+    },
+    {
+      "rating": 40,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": ""
+    },
+    {
+      "rating": 50,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": ""
+    },
+    {
+      "rating": 63,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": ""
+    },
+    {
+      "rating": 80,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": ""
+    },
+    {
+      "rating": 100,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": ""
+    },
+    {
+      "rating": 125,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": ""
+    }
+  ],
+  "rcdCatalog": [
+    {
+      "rating": 25,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": "F202 B-25/0,03"
+    },
+    {
+      "rating": 40,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": ""
+    },
+    {
+      "rating": 63,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": ""
+    },
+    {
+      "rating": 80,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": ""
+    },
+    {
+      "rating": 100,
+      "brand": "ABB",
+      "origin": "Argentina",
+      "model": ""
+    }
+  ],
+  "letThroughEnergy": [
+    {
+      "breakingCapacity": 3000,
+      "upTo16": {
+        "B": 15000,
+        "C": 18000
+      },
+      "upTo32": {
+        "B": 18000,
+        "C": 22000
+      }
+    },
+    {
+      "breakingCapacity": 4500,
+      "upTo16": {
+        "B": 25000,
+        "C": 30000
+      },
+      "upTo32": {
+        "B": 32000,
+        "C": 39000
+      }
+    },
+    {
+      "breakingCapacity": 6000,
+      "upTo16": {
+        "B": 35000,
+        "C": 42000
+      },
+      "upTo32": {
+        "B": 45000,
+        "C": 55000
+      }
+    },
+    {
+      "breakingCapacity": 10000,
+      "upTo16": {
+        "B": 70000,
+        "C": 84000
+      },
+      "upTo32": {
+        "B": 90000,
+        "C": 110000
+      }
+    }
+  ],
+  "cableCatalog": [
+    {
+      "section": 1.5,
+      "brand": "Prysmian",
+      "origin": "Argentina"
+    },
+    {
+      "section": 2.5,
+      "brand": "Prysmian",
+      "origin": "Argentina"
+    },
+    {
+      "section": 4,
+      "brand": "Prysmian",
+      "origin": "Argentina"
+    },
+    {
+      "section": 6,
+      "brand": "Prysmian",
+      "origin": "Argentina"
+    },
+    {
+      "section": 10,
+      "brand": "Prysmian",
+      "origin": "Argentina"
+    },
+    {
+      "section": 16,
+      "brand": "Prysmian",
+      "origin": "Argentina"
+    },
+    {
+      "section": 25,
+      "brand": "Prysmian",
+      "origin": "Argentina"
+    },
+    {
+      "section": 35,
+      "brand": "Prysmian",
+      "origin": "Argentina"
+    },
+    {
+      "section": 50,
+      "brand": "Prysmian",
+      "origin": "Argentina"
+    },
+    {
+      "section": 70,
+      "brand": "Prysmian",
+      "origin": "Argentina"
+    },
+    {
+      "section": 95,
+      "brand": "Prysmian",
+      "origin": "Argentina"
+    },
+    {
+      "section": 120,
+      "brand": "Prysmian",
+      "origin": "Argentina"
+    }
+  ],
+  "parameters": {
+    "sectionalMaxVoltageDropPct": 1,
+    "sectionalMinSection": 2.5,
+    "minPESection": 2.5,
+    "minEarthingSection": 4,
+    "threePhaseRecommendedAboveVA": 7000,
+    "threePhaseRecommendedAboveA": 32
+  },
+  "defaults": {
+    "voltageSinglePhase": 220,
+    "voltageThreePhase": 380,
+    "ambientTemp": 40,
+    "applySimultaneity": false,
+    "forcedGrade": null,
+    "curve": "C",
+    "iccMax": 3000
+  },
+  "sampleRooms": [
+    {
+      "name": "Cuarto",
+      "type": "DOR",
+      "coverage": "COVERED",
+      "length": 6,
+      "width": 3.2
+    },
+    {
+      "name": "Baño",
+      "type": "BAN",
+      "coverage": "COVERED",
+      "length": 2,
+      "width": 2
+    }
+  ]
+}

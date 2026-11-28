@@ -1,0 +1,14 @@
+{
+  "name": "electro-ins",
+  "version": "0.2.0",
+  "description": "Electro Ins - landing y verificador de instalaciones eléctricas (AEA 90364-7-771). Sitio estático para Netlify; el cálculo corre en el navegador.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node frontend/server.js",
+    "build": "node tools/build.mjs",
+    "start:api": "node api/server.js",
+    "test": "cd api && node --test"
+  }
+}

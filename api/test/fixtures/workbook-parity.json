@@ -1,0 +1,3601 @@
+[
+ {
+  "name": "reference workbook as provided (saved values)",
+  "general": {
+   "voltageSinglePhase": 220,
+   "voltageThreePhase": 380,
+   "ambientTemp": 40,
+   "applySimultaneity": false,
+   "forcedGrade": null
+  },
+  "protections": {
+   "curve": "C",
+   "iccMax": 3000
+  },
+  "circuits": [],
+  "rooms": [
+   {
+    "name": "Cuarto",
+    "type": "DOR",
+    "coverage": "COVERED",
+    "length": 6,
+    "width": 3.2,
+    "outlets": {}
+   },
+   {
+    "name": "Baño",
+    "type": "BAN",
+    "coverage": "COVERED",
+    "length": 2,
+    "width": 2,
+    "outlets": {}
+   }
+  ],
+  "sectionalLine": {
+   "phases": 1,
+   "length": null,
+   "circuitsInConduit": null,
+   "forcedSection": null,
+   "forcedRating": null
+  },
+  "calculatedBy": "values saved in the workbook",
+  "expected": {
+   "summary": {
+    "B5": 23.200000000000003,
+    "B6": 0,
+    "B7": 23.200000000000003,
+    "B8": "Mínimo",
+    "B9": 0,
+    "B10": "Mínimo",
+    "B11": "Mínimo",
+    "B12": "Mínimo",
+    "B13": 1,
+    "B14": 0,
+    "B15": 0,
+    "B16": 0,
+    "B17": 0,
+    "B18": "Suministro monofásico admisible (771.9.3.3)",
+    "B19": 3000,
+    "B20": 3000,
+    "B21": 1,
+    "B22": 7,
+    "B23": "REVISAR: 7 observación(es)"
+   },
+   "minCircuits": [
+    {
+     "projected": 0,
+     "minimum": 1,
+     "status": "Faltan 1"
+    },
+    {
+     "projected": 0,
+     "minimum": 1,
+     "status": "Faltan 1"
+    },
+    {
+     "projected": 0,
+     "minimum": 0,
+     "status": "OK"
+    },
+    {
+     "projected": 0,
+     "minimum": 2,
+     "status": "Faltan 2"
+    },
+    {
+     "projected": 0,
+     "minimum": 2,
+     "status": "Faltan 2"
+    }
+   ],
+   "rooms": [
+    {
+     "C": "DOR-B",
+     "E": 19.200000000000003,
+     "F": 6,
+     "G": 1,
+     "H": 0,
+     "I": 3,
+     "J": 0,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "Faltan: 1 IUG 3 TUG"
+    },
+    {
+     "C": "BAN",
+     "E": 4,
+     "F": 2,
+     "G": 1,
+     "H": 0,
+     "I": 1,
+     "J": 0,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "Faltan: 1 IUG 1 TUG"
+    }
+   ],
+   "circuits": [],
+   "sectionalLine": {
+    "B": "Seccional",
+    "C": 1,
+    "D": "Seccional",
+    "E": 0,
+    "F": null,
+    "G": null,
+    "H": null,
+    "I": 0,
+    "J": 0,
+    "K": 6,
+    "L": null,
+    "M": 6,
+    "N": 2.5,
+    "O": 1,
+    "P": 1.5,
+    "Q": null,
+    "R": 1,
+    "S": 1.5,
+    "T": 2.5,
+    "U": 2.5,
+    "V": 21,
+    "W": 2.5,
+    "X": null,
+    "Y": null,
+    "Z": 82656.25,
+    "AA": 18000,
+    "AB": "OK",
+    "AC": "OK",
+    "AD": "OK",
+    "AE": "Sin largo",
+    "AF": "OK",
+    "AG": "Falta largo",
+    "AI": 1.5
+   },
+   "protections": [
+    {
+     "A": 125,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 125A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 100,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 100A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 80,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 80A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 63,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 63A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 50,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 50A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 40,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 40A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 32,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 32A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 25,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 25A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 20,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 20A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 16,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 16A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 10,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 10A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 6,
+     "B": 0,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 6A, Curva C, Icc=3000 A, Clase 3"
+    }
+   ]
+  }
+ },
+ {
+  "name": "reference workbook as provided (saved values) (recalculated)",
+  "general": {
+   "voltageSinglePhase": 220,
+   "voltageThreePhase": 380,
+   "ambientTemp": 40,
+   "applySimultaneity": false,
+   "forcedGrade": null
+  },
+  "protections": {
+   "curve": "C",
+   "iccMax": 3000
+  },
+  "circuits": [],
+  "rooms": [
+   {
+    "name": "Cuarto",
+    "type": "DOR",
+    "coverage": "COVERED",
+    "length": 6,
+    "width": 3.2,
+    "outlets": {}
+   },
+   {
+    "name": "Baño",
+    "type": "BAN",
+    "coverage": "COVERED",
+    "length": 2,
+    "width": 2,
+    "outlets": {}
+   }
+  ],
+  "sectionalLine": {
+   "phases": 1,
+   "length": null,
+   "circuitsInConduit": null,
+   "forcedSection": null,
+   "forcedRating": null
+  },
+  "calculatedBy": "LibreOffice recalculation of the workbook",
+  "expected": {
+   "summary": {
+    "B5": 23.2,
+    "B6": 0,
+    "B7": 23.2,
+    "B8": "Mínimo",
+    "B9": 0,
+    "B10": "Mínimo",
+    "B11": "Mínimo",
+    "B12": "Mínimo",
+    "B13": 1,
+    "B14": 0,
+    "B15": 0,
+    "B16": 0,
+    "B17": 0,
+    "B18": "Suministro monofásico admisible (771.9.3.3)",
+    "B19": 3000,
+    "B20": 3000,
+    "B21": 1,
+    "B22": 7,
+    "B23": "REVISAR: 7 observación(es)"
+   },
+   "minCircuits": [
+    {
+     "projected": 0,
+     "minimum": 1,
+     "status": "Faltan 1"
+    },
+    {
+     "projected": 0,
+     "minimum": 1,
+     "status": "Faltan 1"
+    },
+    {
+     "projected": 0,
+     "minimum": 0,
+     "status": "OK"
+    },
+    {
+     "projected": 0,
+     "minimum": 2,
+     "status": "Faltan 2"
+    },
+    {
+     "projected": 0,
+     "minimum": 2,
+     "status": "Faltan 2"
+    }
+   ],
+   "rooms": [
+    {
+     "C": "DOR-B",
+     "E": 19.2,
+     "F": 6,
+     "G": 1,
+     "H": 0,
+     "I": 3,
+     "J": 0,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "Faltan: 1 IUG 3 TUG"
+    },
+    {
+     "C": "BAN",
+     "E": 4,
+     "F": 2,
+     "G": 1,
+     "H": 0,
+     "I": 1,
+     "J": 0,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "Faltan: 1 IUG 1 TUG"
+    }
+   ],
+   "circuits": [],
+   "sectionalLine": {
+    "B": "Seccional",
+    "C": 1,
+    "D": "Seccional",
+    "E": 0,
+    "F": null,
+    "G": null,
+    "H": null,
+    "I": 0,
+    "J": 0,
+    "K": 6,
+    "L": null,
+    "M": 6,
+    "N": 2.5,
+    "O": 1,
+    "P": 1.5,
+    "Q": null,
+    "R": 1,
+    "S": 1.5,
+    "T": 2.5,
+    "U": 2.5,
+    "V": 21,
+    "W": 2.5,
+    "X": null,
+    "Y": null,
+    "Z": 82656.25,
+    "AA": 18000,
+    "AB": "OK",
+    "AC": "OK",
+    "AD": "OK",
+    "AE": "Sin largo",
+    "AF": "OK",
+    "AG": "Falta largo",
+    "AI": 1.5
+   },
+   "protections": [
+    {
+     "A": 125,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 125A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 100,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 100A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 80,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 80A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 63,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 63A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 50,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 50A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 40,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 40A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 32,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 32A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 25,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 25A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 20,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 20A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 16,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 16A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 10,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 10A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 6,
+     "B": 0,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 6A, Curva C, Icc=3000 A, Clase 3"
+    }
+   ]
+  }
+ },
+ {
+  "name": "medium flat, three circuits",
+  "general": {
+   "voltageSinglePhase": 220,
+   "voltageThreePhase": 380,
+   "ambientTemp": 40,
+   "applySimultaneity": false,
+   "forcedGrade": null
+  },
+  "protections": {
+   "curve": "C",
+   "iccMax": 3000
+  },
+  "circuits": [
+   {
+    "id": "c1",
+    "type": "IUG",
+    "phases": 1,
+    "length": 15,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c2",
+    "type": "TUG",
+    "phases": 1,
+    "length": 18,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c3",
+    "type": "TUE",
+    "phases": 1,
+    "length": 12,
+    "knownLoadVA": 3500,
+    "circuitsInConduit": 2,
+    "forcedSection": null,
+    "forcedRating": null
+   }
+  ],
+  "rooms": [
+   {
+    "name": "Living",
+    "type": "SALA",
+    "coverage": "COVERED",
+    "length": 5,
+    "width": 4,
+    "outlets": {
+     "c1": 2,
+     "c2": 4
+    }
+   },
+   {
+    "name": "Bedroom 1",
+    "type": "DOR",
+    "coverage": "COVERED",
+    "length": 3.5,
+    "width": 3,
+    "outlets": {
+     "c1": 1,
+     "c2": 3
+    }
+   },
+   {
+    "name": "Bedroom 2",
+    "type": "DOR",
+    "coverage": "COVERED",
+    "length": 3,
+    "width": 2.8,
+    "outlets": {
+     "c1": 1,
+     "c2": 2
+    }
+   },
+   {
+    "name": "Kitchen",
+    "type": "COC",
+    "coverage": "COVERED",
+    "length": 3,
+    "width": 2.5,
+    "outlets": {
+     "c1": 1,
+     "c2": 3,
+     "c3": 1
+    }
+   },
+   {
+    "name": "Bath",
+    "type": "BAN",
+    "coverage": "COVERED",
+    "length": 2,
+    "width": 1.5,
+    "outlets": {
+     "c1": 1,
+     "c2": 1
+    }
+   },
+   {
+    "name": "Hall",
+    "type": "PAS",
+    "coverage": "COVERED",
+    "length": 4,
+    "width": 1,
+    "outlets": {
+     "c1": 1
+    }
+   },
+   {
+    "name": "Balcony",
+    "type": "PAS",
+    "coverage": "SEMI_COVERED",
+    "length": 3,
+    "width": 1.2,
+    "outlets": {
+     "c1": 1
+    }
+   },
+   {
+    "name": "Laundry",
+    "type": "LAV",
+    "coverage": "COVERED",
+    "length": 2,
+    "width": 1.5,
+    "outlets": {
+     "c1": 1,
+     "c2": 1
+    }
+   }
+  ],
+  "sectionalLine": {
+   "phases": 1,
+   "length": 10,
+   "circuitsInConduit": null,
+   "forcedSection": null,
+   "forcedRating": null
+  },
+  "calculatedBy": "LibreOffice recalculation of the workbook",
+  "expected": {
+   "summary": {
+    "B5": 56.4,
+    "B6": 3.6,
+    "B7": 58.2,
+    "B8": "Mínimo",
+    "B9": 6591,
+    "B10": "Medio",
+    "B11": "Medio",
+    "B12": "Medio",
+    "B13": 1,
+    "B14": 6591,
+    "B15": 0,
+    "B16": 6591,
+    "B17": 29.9590909090909,
+    "B18": "Suministro monofásico admisible (771.9.3.3)",
+    "B19": 3000,
+    "B20": 3000,
+    "B21": 1,
+    "B22": 4,
+    "B23": "REVISAR: 4 observación(es)"
+   },
+   "minCircuits": [
+    {
+     "projected": 1,
+     "minimum": 1,
+     "status": "OK"
+    },
+    {
+     "projected": 1,
+     "minimum": 1,
+     "status": "OK"
+    },
+    {
+     "projected": 1,
+     "minimum": 0,
+     "status": "OK"
+    },
+    {
+     "projected": 3,
+     "minimum": 3,
+     "status": "OK"
+    },
+    {
+     "projected": 3,
+     "minimum": 3,
+     "status": "OK"
+    }
+   ],
+   "rooms": [
+    {
+     "C": "SALA",
+     "E": 20,
+     "F": 5,
+     "G": 2,
+     "H": 2,
+     "I": 4,
+     "J": 4,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "DOR-B",
+     "E": 10.5,
+     "F": 3.5,
+     "G": 1,
+     "H": 1,
+     "I": 3,
+     "J": 3,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "DOR-A",
+     "E": 8.4,
+     "F": 3,
+     "G": 1,
+     "H": 1,
+     "I": 2,
+     "J": 2,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "COC",
+     "E": 7.5,
+     "F": 3,
+     "G": 2,
+     "H": 1,
+     "I": 3,
+     "J": 3,
+     "K": 0,
+     "L": 1,
+     "M": 2,
+     "N": "Faltan: 1 IUG"
+    },
+    {
+     "C": "BAN",
+     "E": 3,
+     "F": 2,
+     "G": 1,
+     "H": 1,
+     "I": 1,
+     "J": 1,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "PAS",
+     "E": 4,
+     "F": 4,
+     "G": 1,
+     "H": 1,
+     "I": 1,
+     "J": 0,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "Faltan: 1 TUG"
+    },
+    {
+     "C": "PAS",
+     "E": 3.6,
+     "F": 3,
+     "G": 1,
+     "H": 1,
+     "I": 1,
+     "J": 0,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "Faltan: 1 TUG"
+    },
+    {
+     "C": "LAV",
+     "E": 3,
+     "F": 2,
+     "G": 1,
+     "H": 1,
+     "I": 2,
+     "J": 1,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "Faltan: 1 TUG"
+    }
+   ],
+   "circuits": [
+    {
+     "B": "IUG",
+     "C": 1,
+     "D": "General",
+     "E": 9,
+     "F": 15,
+     "G": 891,
+     "H": null,
+     "I": 891,
+     "J": 4.05,
+     "K": 6,
+     "L": 16,
+     "M": 6,
+     "N": 1.5,
+     "O": 1,
+     "P": 1.5,
+     "Q": 15,
+     "R": 2,
+     "S": 1.5,
+     "T": 1.5,
+     "U": 1.5,
+     "V": 15,
+     "W": 2.5,
+     "X": 0.717954545454545,
+     "Y": 1.60310950413223,
+     "Z": 29756.25,
+     "AA": 18000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    },
+    {
+     "B": "TUG",
+     "C": 1,
+     "D": "General",
+     "E": 14,
+     "F": 15,
+     "G": 2200,
+     "H": null,
+     "I": 2200,
+     "J": 10,
+     "K": 10,
+     "L": 20,
+     "M": 10,
+     "N": 2.5,
+     "O": 1,
+     "P": 1.5,
+     "Q": 18,
+     "R": 2,
+     "S": 2.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 21,
+     "W": 2.5,
+     "X": 1.22727272727273,
+     "Y": 2.11242768595041,
+     "Z": 82656.25,
+     "AA": 18000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    },
+    {
+     "B": "TUE",
+     "C": 1,
+     "D": "Especial",
+     "E": 1,
+     "F": 12,
+     "G": 3300,
+     "H": 3500,
+     "I": 3500,
+     "J": 15.9090909090909,
+     "K": 16,
+     "L": 32,
+     "M": 16,
+     "N": 2.5,
+     "O": 0.8,
+     "P": 2.5,
+     "Q": 12,
+     "R": 2,
+     "S": 2.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 16.8,
+     "W": 2.5,
+     "X": 1.30165289256198,
+     "Y": 2.18680785123967,
+     "Z": 82656.25,
+     "AA": 18000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    }
+   ],
+   "sectionalLine": {
+    "B": "Seccional",
+    "C": 1,
+    "D": "Seccional",
+    "E": 24,
+    "F": null,
+    "G": null,
+    "H": null,
+    "I": 6591,
+    "J": 29.9590909090909,
+    "K": 32,
+    "L": null,
+    "M": 32,
+    "N": 2.5,
+    "O": 1,
+    "P": 6,
+    "Q": 10,
+    "R": 1,
+    "S": 6,
+    "T": 6,
+    "U": 6,
+    "V": 36,
+    "W": 6,
+    "X": 0.885154958677686,
+    "Y": 0.885154958677686,
+    "Z": 476100,
+    "AA": 22000,
+    "AB": "OK",
+    "AC": "OK",
+    "AD": "OK",
+    "AE": "OK",
+    "AF": "OK",
+    "AG": "OK",
+    "AI": 1.5
+   },
+   "protections": [
+    {
+     "A": 125,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 125A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 100,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 100A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 80,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 80A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 63,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 63A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 50,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 50A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 40,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 40A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 32,
+     "B": 0,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 32A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 25,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 25A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 20,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 20A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 16,
+     "B": 1,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 16A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 10,
+     "B": 1,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 10A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 6,
+     "B": 1,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 6A, Curva C, Icc=3000 A, Clase 3"
+    }
+   ]
+  }
+ },
+ {
+  "name": "large house, superior grade, three-phase supply, simultaneity, 45 C, curve B",
+  "general": {
+   "voltageSinglePhase": 220,
+   "voltageThreePhase": 380,
+   "ambientTemp": 45,
+   "applySimultaneity": true,
+   "forcedGrade": null
+  },
+  "protections": {
+   "curve": "B",
+   "iccMax": 4.5
+  },
+  "circuits": [
+   {
+    "id": "c1",
+    "type": "IUG",
+    "phases": 1,
+    "length": 20,
+    "knownLoadVA": null,
+    "circuitsInConduit": 2,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c2",
+    "type": "IUG",
+    "phases": 1,
+    "length": 25,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c3",
+    "type": "TUG",
+    "phases": 1,
+    "length": 22,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c4",
+    "type": "TUG",
+    "phases": 1,
+    "length": 30,
+    "knownLoadVA": null,
+    "circuitsInConduit": 3,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c5",
+    "type": "TUE",
+    "phases": 1,
+    "length": 15,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": 4,
+    "forcedRating": null
+   },
+   {
+    "id": "c6",
+    "type": "IUE",
+    "phases": 1,
+    "length": 18,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c7",
+    "type": "ACU",
+    "phases": 3,
+    "length": 25,
+    "knownLoadVA": 9000,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": 20
+   },
+   {
+    "id": "c8",
+    "type": "APM",
+    "phases": 1,
+    "length": 12,
+    "knownLoadVA": 1500,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   }
+  ],
+  "rooms": [
+   {
+    "name": "Living",
+    "type": "SALA",
+    "coverage": "COVERED",
+    "length": 8,
+    "width": 6,
+    "outlets": {
+     "c1": 3,
+     "c3": 8,
+     "c5": 1
+    }
+   },
+   {
+    "name": "Master",
+    "type": "DOR",
+    "coverage": "COVERED",
+    "length": 7,
+    "width": 5.5,
+    "outlets": {
+     "c1": 2,
+     "c3": 3,
+     "c5": 1
+    }
+   },
+   {
+    "name": "Bed 2",
+    "type": "DOR",
+    "coverage": "COVERED",
+    "length": 4,
+    "width": 3.5,
+    "outlets": {
+     "c2": 1,
+     "c4": 3
+    }
+   },
+   {
+    "name": "Bed 3",
+    "type": "DOR",
+    "coverage": "COVERED",
+    "length": 4,
+    "width": 3,
+    "outlets": {
+     "c2": 1,
+     "c4": 3
+    }
+   },
+   {
+    "name": "Kitchen",
+    "type": "COC",
+    "coverage": "COVERED",
+    "length": 5,
+    "width": 4,
+    "outlets": {
+     "c2": 2,
+     "c4": 4,
+     "c5": 1
+    }
+   },
+   {
+    "name": "Bath 1",
+    "type": "BAN",
+    "coverage": "COVERED",
+    "length": 3,
+    "width": 2,
+    "outlets": {
+     "c2": 1,
+     "c4": 1
+    }
+   },
+   {
+    "name": "Bath 2",
+    "type": "BAN",
+    "coverage": "COVERED",
+    "length": 2.5,
+    "width": 2,
+    "outlets": {
+     "c2": 1,
+     "c4": 1
+    }
+   },
+   {
+    "name": "Garage",
+    "type": "VES",
+    "coverage": "COVERED",
+    "length": 6,
+    "width": 5,
+    "outlets": {
+     "c1": 1,
+     "c3": 3
+    }
+   },
+   {
+    "name": "Gallery",
+    "type": "PAS",
+    "coverage": "SEMI_COVERED",
+    "length": 9,
+    "width": 2.5,
+    "outlets": {
+     "c1": 2,
+     "c3": 2,
+     "c6": 3
+    }
+   },
+   {
+    "name": "Laundry",
+    "type": "LAV",
+    "coverage": "COVERED",
+    "length": 3,
+    "width": 2,
+    "outlets": {
+     "c2": 1,
+     "c4": 2,
+     "c5": 1
+    }
+   },
+   {
+    "name": "Study",
+    "type": "SALA",
+    "coverage": "COVERED",
+    "length": 4,
+    "width": 3.5,
+    "outlets": {
+     "c1": 1,
+     "c3": 3
+    }
+   }
+  ],
+  "sectionalLine": {
+   "phases": 3,
+   "length": 15,
+   "circuitsInConduit": 1,
+   "forcedSection": null,
+   "forcedRating": null
+  },
+  "calculatedBy": "LibreOffice recalculation of the workbook",
+  "expected": {
+   "summary": {
+    "B5": 193.5,
+    "B6": 22.5,
+    "B7": 204.75,
+    "B8": "Superior",
+    "B9": 10274,
+    "B10": "Elevado",
+    "B11": "Superior",
+    "B12": "Superior",
+    "B13": 0.7,
+    "B14": 7191.8,
+    "B15": 10500,
+    "B16": 17691.8,
+    "B17": 26.8799091906553,
+    "B18": "Suministro trifásico admisible (771.9.3.3)",
+    "B19": 4500,
+    "B20": 4500,
+    "B21": 0.91,
+    "B22": 1,
+    "B23": "REVISAR: 1 observación(es)"
+   },
+   "minCircuits": [
+    {
+     "projected": 2,
+     "minimum": 2,
+     "status": "OK"
+    },
+    {
+     "projected": 2,
+     "minimum": 2,
+     "status": "OK"
+    },
+    {
+     "projected": 1,
+     "minimum": 1,
+     "status": "OK"
+    },
+    {
+     "projected": 6,
+     "minimum": 5,
+     "status": "OK"
+    },
+    {
+     "projected": 8,
+     "minimum": 6,
+     "status": "OK"
+    }
+   ],
+   "rooms": [
+    {
+     "C": "SALA",
+     "E": 48,
+     "F": 8,
+     "G": 3,
+     "H": 3,
+     "I": 8,
+     "J": 8,
+     "K": 1,
+     "L": 1,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "DOR-C",
+     "E": 38.5,
+     "F": 7,
+     "G": 2,
+     "H": 2,
+     "I": 3,
+     "J": 3,
+     "K": 1,
+     "L": 1,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "DOR-B",
+     "E": 14,
+     "F": 4,
+     "G": 1,
+     "H": 1,
+     "I": 3,
+     "J": 3,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "DOR-B",
+     "E": 12,
+     "F": 4,
+     "G": 1,
+     "H": 1,
+     "I": 3,
+     "J": 3,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "COC",
+     "E": 20,
+     "F": 5,
+     "G": 2,
+     "H": 2,
+     "I": 4,
+     "J": 4,
+     "K": 1,
+     "L": 1,
+     "M": 3,
+     "N": "OK"
+    },
+    {
+     "C": "BAN",
+     "E": 6,
+     "F": 3,
+     "G": 1,
+     "H": 1,
+     "I": 1,
+     "J": 1,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "BAN",
+     "E": 5,
+     "F": 2.5,
+     "G": 1,
+     "H": 1,
+     "I": 1,
+     "J": 1,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "VES",
+     "E": 30,
+     "F": 6,
+     "G": 1,
+     "H": 1,
+     "I": 3,
+     "J": 3,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "PAS",
+     "E": 22.5,
+     "F": 9,
+     "G": 2,
+     "H": 2,
+     "I": 2,
+     "J": 2,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "LAV",
+     "E": 6,
+     "F": 3,
+     "G": 1,
+     "H": 1,
+     "I": 2,
+     "J": 2,
+     "K": 1,
+     "L": 1,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "SALA",
+     "E": 14,
+     "F": 4,
+     "G": 1,
+     "H": 1,
+     "I": 3,
+     "J": 3,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    }
+   ],
+   "circuits": [
+    {
+     "B": "IUG",
+     "C": 1,
+     "D": "General",
+     "E": 9,
+     "F": 15,
+     "G": 891,
+     "H": null,
+     "I": 891,
+     "J": 4.05,
+     "K": 6,
+     "L": 16,
+     "M": 6,
+     "N": 1.5,
+     "O": 0.728,
+     "P": 1.5,
+     "Q": 20,
+     "R": 2,
+     "S": 1.5,
+     "T": 1.5,
+     "U": 1.5,
+     "V": 10.92,
+     "W": 2.5,
+     "X": 0.957272727272727,
+     "Y": 1.30645299043062,
+     "Z": 29756.25,
+     "AA": 25000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    },
+    {
+     "B": "IUG",
+     "C": 1,
+     "D": "General",
+     "E": 7,
+     "F": 15,
+     "G": 693,
+     "H": null,
+     "I": 693,
+     "J": 3.15,
+     "K": 6,
+     "L": 16,
+     "M": 6,
+     "N": 1.5,
+     "O": 0.91,
+     "P": 1.5,
+     "Q": 25,
+     "R": 2,
+     "S": 1.5,
+     "T": 1.5,
+     "U": 1.5,
+     "V": 13.65,
+     "W": 2.5,
+     "X": 0.930681818181818,
+     "Y": 1.27986208133971,
+     "Z": 29756.25,
+     "AA": 25000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    },
+    {
+     "B": "TUG",
+     "C": 1,
+     "D": "General",
+     "E": 19,
+     "F": 15,
+     "G": 2200,
+     "H": null,
+     "I": 2200,
+     "J": 10,
+     "K": 10,
+     "L": 20,
+     "M": 10,
+     "N": 2.5,
+     "O": 0.91,
+     "P": 1.5,
+     "Q": 22,
+     "R": 2,
+     "S": 2.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 19.11,
+     "W": 2.5,
+     "X": 1.5,
+     "Y": 1.84918026315789,
+     "Z": 82656.25,
+     "AA": 25000,
+     "AB": "Excede 15 bocas",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "REVISAR",
+     "AI": 1.5
+    },
+    {
+     "B": "TUG",
+     "C": 1,
+     "D": "General",
+     "E": 14,
+     "F": 15,
+     "G": 2200,
+     "H": null,
+     "I": 2200,
+     "J": 10,
+     "K": 10,
+     "L": 20,
+     "M": 10,
+     "N": 2.5,
+     "O": 0.637,
+     "P": 2.5,
+     "Q": 30,
+     "R": 2,
+     "S": 4,
+     "T": 4,
+     "U": 4,
+     "V": 17.836,
+     "W": 4,
+     "X": 1.36363636363636,
+     "Y": 1.71281662679426,
+     "Z": 211600,
+     "AA": 25000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    },
+    {
+     "B": "TUE",
+     "C": 1,
+     "D": "Especial",
+     "E": 4,
+     "F": 12,
+     "G": 3300,
+     "H": null,
+     "I": 3300,
+     "J": 15,
+     "K": 16,
+     "L": 32,
+     "M": 16,
+     "N": 2.5,
+     "O": 0.91,
+     "P": 2.5,
+     "Q": 15,
+     "R": 2,
+     "S": 2.5,
+     "T": 2.5,
+     "U": 4,
+     "V": 25.48,
+     "W": 4,
+     "X": 1.02272727272727,
+     "Y": 1.37190753588517,
+     "Z": 211600,
+     "AA": 25000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    },
+    {
+     "B": "IUE",
+     "C": 1,
+     "D": "Especial",
+     "E": 3,
+     "F": 12,
+     "G": 990,
+     "H": null,
+     "I": 990,
+     "J": 4.5,
+     "K": 6,
+     "L": 32,
+     "M": 6,
+     "N": 2.5,
+     "O": 0.91,
+     "P": 1.5,
+     "Q": 18,
+     "R": 2,
+     "S": 1.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 19.11,
+     "W": 2.5,
+     "X": 0.552272727272727,
+     "Y": 0.901452990430622,
+     "Z": 82656.25,
+     "AA": 25000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    },
+    {
+     "B": "ACU",
+     "C": 3,
+     "D": "Específico",
+     "E": 0,
+     "F": null,
+     "G": 0,
+     "H": 9000,
+     "I": 9000,
+     "J": 13.6740853229122,
+     "K": 16,
+     "L": null,
+     "M": 20,
+     "N": 2.5,
+     "O": 0.91,
+     "P": 4,
+     "Q": 25,
+     "R": 2,
+     "S": 2.5,
+     "T": 4,
+     "U": 4,
+     "V": 22.75,
+     "W": 4,
+     "X": 0.779085872576177,
+     "Y": 1.12826613573407,
+     "Z": 211600,
+     "AA": 32000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 2.5
+    },
+    {
+     "B": "APM",
+     "C": 1,
+     "D": "Específico",
+     "E": 0,
+     "F": 15,
+     "G": 0,
+     "H": 1500,
+     "I": 1500,
+     "J": 6.81818181818182,
+     "K": 10,
+     "L": 25,
+     "M": 10,
+     "N": 2.5,
+     "O": 0.91,
+     "P": 1.5,
+     "Q": 12,
+     "R": 4,
+     "S": 1.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 19.11,
+     "W": 2.5,
+     "X": 0.557851239669422,
+     "Y": 0.907031502827316,
+     "Z": 82656.25,
+     "AA": 25000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    }
+   ],
+   "sectionalLine": {
+    "B": "Seccional",
+    "C": 3,
+    "D": "Seccional",
+    "E": 56,
+    "F": null,
+    "G": null,
+    "H": null,
+    "I": 17691.8,
+    "J": 26.8799091906553,
+    "K": 32,
+    "L": null,
+    "M": 32,
+    "N": 2.5,
+    "O": 0.91,
+    "P": 10,
+    "Q": 15,
+    "R": 1,
+    "S": 4,
+    "T": 10,
+    "U": 10,
+    "V": 40.04,
+    "W": 10,
+    "X": 0.349180263157895,
+    "Y": 0.349180263157895,
+    "Z": 1322500,
+    "AA": 32000,
+    "AB": "OK",
+    "AC": "OK",
+    "AD": "OK",
+    "AE": "OK",
+    "AF": "OK",
+    "AG": "OK",
+    "AI": 2.5
+   },
+   "protections": [
+    {
+     "A": 125,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 125A, Curva B, Icc=4500 A, Clase 3"
+    },
+    {
+     "A": 100,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 100A, Curva B, Icc=4500 A, Clase 3"
+    },
+    {
+     "A": 80,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 80A, Curva B, Icc=4500 A, Clase 3"
+    },
+    {
+     "A": 63,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 63A, Curva B, Icc=4500 A, Clase 3"
+    },
+    {
+     "A": 50,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 50A, Curva B, Icc=4500 A, Clase 3"
+    },
+    {
+     "A": 40,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 40A, Curva B, Icc=4500 A, Clase 3"
+    },
+    {
+     "A": 32,
+     "B": 0,
+     "C": 0,
+     "E": 1,
+     "G": 4,
+     "K": "IEC 60898, 32A, Curva B, Icc=4500 A, Clase 3"
+    },
+    {
+     "A": 25,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 25A, Curva B, Icc=4500 A, Clase 3"
+    },
+    {
+     "A": 20,
+     "B": 1,
+     "C": 1,
+     "E": 1,
+     "G": 4,
+     "K": "IEC 60898, 20A, Curva B, Icc=4500 A, Clase 3"
+    },
+    {
+     "A": 16,
+     "B": 1,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 16A, Curva B, Icc=4500 A, Clase 3"
+    },
+    {
+     "A": 10,
+     "B": 3,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 10A, Curva B, Icc=4500 A, Clase 3"
+    },
+    {
+     "A": 6,
+     "B": 3,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 6A, Curva B, Icc=4500 A, Clase 3"
+    }
+   ]
+  }
+ },
+ {
+  "name": "edge cases: forced grade, missing data, limits exceeded, Icc above 10 kA",
+  "general": {
+   "voltageSinglePhase": 220,
+   "voltageThreePhase": 380,
+   "ambientTemp": 40,
+   "applySimultaneity": false,
+   "forcedGrade": "ELEVADO"
+  },
+  "protections": {
+   "curve": "C",
+   "iccMax": 12000
+  },
+  "circuits": [
+   {
+    "id": "c1",
+    "type": "IUG",
+    "phases": 1,
+    "length": null,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c2",
+    "type": "TUG",
+    "phases": 1,
+    "length": 150,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c3",
+    "type": "ACU",
+    "phases": 1,
+    "length": 10,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c4",
+    "type": "TUE",
+    "phases": 1,
+    "length": 10,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": 40
+   },
+   {
+    "id": "c5",
+    "type": "OCE",
+    "phases": 1,
+    "length": 5,
+    "knownLoadVA": 30000,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c6",
+    "type": "IUG",
+    "phases": 1,
+    "length": 400,
+    "knownLoadVA": 3000,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c7",
+    "type": "MBTF",
+    "phases": 1,
+    "length": 8,
+    "knownLoadVA": 500,
+    "circuitsInConduit": null,
+    "forcedSection": 1.5,
+    "forcedRating": null
+   }
+  ],
+  "rooms": [
+   {
+    "name": "Big room",
+    "type": "SALA",
+    "coverage": "COVERED",
+    "length": 6,
+    "width": 6,
+    "outlets": {
+     "c1": 16,
+     "c2": 6
+    }
+   },
+   {
+    "name": "Store",
+    "type": "OTRO",
+    "coverage": "NOT_COUNTED",
+    "length": 4,
+    "width": 3,
+    "outlets": {
+     "c2": 1
+    }
+   },
+   {
+    "name": "No dims",
+    "type": "DOR",
+    "coverage": "COVERED",
+    "length": null,
+    "width": null,
+    "outlets": {
+     "c1": 1,
+     "c2": 2
+    }
+   },
+   {
+    "name": "No type",
+    "type": null,
+    "coverage": "COVERED",
+    "length": 3,
+    "width": 3,
+    "outlets": {}
+   },
+   {
+    "name": "Hall 12",
+    "type": "VES",
+    "coverage": "COVERED",
+    "length": 1.6,
+    "width": 7.5,
+    "outlets": {
+     "c1": 1,
+     "c2": 1
+    }
+   },
+   {
+    "name": "Bed 10",
+    "type": "DOR",
+    "coverage": "COVERED",
+    "length": 4,
+    "width": 2.5,
+    "outlets": {
+     "c1": 1,
+     "c2": 3
+    }
+   },
+   {
+    "name": "Bed 36",
+    "type": "DOR",
+    "coverage": "COVERED",
+    "length": 6,
+    "width": 6,
+    "outlets": {
+     "c1": 1,
+     "c2": 3
+    }
+   },
+   {
+    "name": "Corridor 2",
+    "type": "PAS",
+    "coverage": "COVERED",
+    "length": 2,
+    "width": 1,
+    "outlets": {
+     "c1": 1
+    }
+   },
+   {
+    "name": "Corridor 5",
+    "type": "PAS",
+    "coverage": "COVERED",
+    "length": 5,
+    "width": 1,
+    "outlets": {
+     "c1": 1,
+     "c2": 1
+    }
+   }
+  ],
+  "sectionalLine": {
+   "phases": 1,
+   "length": null,
+   "circuitsInConduit": null,
+   "forcedSection": 10,
+   "forcedRating": null
+  },
+  "calculatedBy": "LibreOffice recalculation of the workbook",
+  "expected": {
+   "summary": {
+    "B5": 110,
+    "B6": 0,
+    "B7": 110,
+    "B8": "Medio",
+    "B9": 10678,
+    "B10": "Elevado",
+    "B11": "Elevado",
+    "B12": "Elevado",
+    "B13": 1,
+    "B14": 10678,
+    "B15": 30500,
+    "B16": 41178,
+    "B17": 187.172727272727,
+    "B18": "Se recomienda suministro TRIFÁSICO: la carga supera 7 kVA o 32 A (771.9.3.3)",
+    "B19": 12000,
+    "B20": "> 10 kA",
+    "B21": 1,
+    "B22": 9,
+    "B23": "REVISAR: 9 observación(es)"
+   },
+   "minCircuits": [
+    {
+     "projected": 2,
+     "minimum": 2,
+     "status": "OK"
+    },
+    {
+     "projected": 1,
+     "minimum": 2,
+     "status": "Faltan 1"
+    },
+    {
+     "projected": 1,
+     "minimum": 1,
+     "status": "OK"
+    },
+    {
+     "projected": 4,
+     "minimum": 5,
+     "status": "Faltan 1"
+    },
+    {
+     "projected": 7,
+     "minimum": 5,
+     "status": "OK"
+    }
+   ],
+   "rooms": [
+    {
+     "C": "SALA",
+     "E": 36,
+     "F": 6,
+     "G": 2,
+     "H": 16,
+     "I": 6,
+     "J": 6,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "OTRO",
+     "E": 12,
+     "F": 4,
+     "G": 0,
+     "H": 0,
+     "I": 0,
+     "J": 1,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "DOR-A",
+     "E": 0,
+     "F": 0,
+     "G": 1,
+     "H": 1,
+     "I": 2,
+     "J": 2,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": null,
+     "E": 9,
+     "F": 3,
+     "G": null,
+     "H": 0,
+     "I": null,
+     "J": 0,
+     "K": null,
+     "L": 0,
+     "M": null,
+     "N": "Definir tipo"
+    },
+    {
+     "C": "VES",
+     "E": 12,
+     "F": 7.5,
+     "G": 1,
+     "H": 1,
+     "I": 1,
+     "J": 1,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "DOR-B",
+     "E": 10,
+     "F": 4,
+     "G": 1,
+     "H": 1,
+     "I": 3,
+     "J": 3,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "DOR-B",
+     "E": 36,
+     "F": 6,
+     "G": 1,
+     "H": 1,
+     "I": 3,
+     "J": 3,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "PAS",
+     "E": 2,
+     "F": 2,
+     "G": 1,
+     "H": 1,
+     "I": 0,
+     "J": 0,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    },
+    {
+     "C": "PAS",
+     "E": 5,
+     "F": 5,
+     "G": 1,
+     "H": 1,
+     "I": 1,
+     "J": 1,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "OK"
+    }
+   ],
+   "circuits": [
+    {
+     "B": "IUG",
+     "C": 1,
+     "D": "General",
+     "E": 22,
+     "F": 15,
+     "G": 2178,
+     "H": null,
+     "I": 2178,
+     "J": 9.9,
+     "K": 10,
+     "L": 16,
+     "M": 10,
+     "N": 1.5,
+     "O": 1,
+     "P": 1.5,
+     "Q": null,
+     "R": 2,
+     "S": 1.5,
+     "T": 1.5,
+     "U": 1.5,
+     "V": 15,
+     "W": 2.5,
+     "X": null,
+     "Y": null,
+     "Z": 29756.25,
+     "AA": null,
+     "AB": "Excede 15 bocas",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "Sin largo",
+     "AF": "Consultar fabricante",
+     "AG": "REVISAR",
+     "AI": 1.5
+    },
+    {
+     "B": "TUG",
+     "C": 1,
+     "D": "General",
+     "E": 17,
+     "F": 15,
+     "G": 2200,
+     "H": null,
+     "I": 2200,
+     "J": 10,
+     "K": 10,
+     "L": 20,
+     "M": 10,
+     "N": 2.5,
+     "O": 1,
+     "P": 1.5,
+     "Q": 150,
+     "R": 2,
+     "S": 16,
+     "T": 16,
+     "U": 16,
+     "V": 66,
+     "W": 16,
+     "X": 1.63636363636364,
+     "Y": 1.63636363636364,
+     "Z": 3385600,
+     "AA": null,
+     "AB": "Excede 15 bocas",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "Consultar fabricante",
+     "AG": "REVISAR",
+     "AI": 1.5
+    },
+    {
+     "B": "ACU",
+     "C": 1,
+     "D": "Específico",
+     "E": 0,
+     "F": null,
+     "G": 0,
+     "H": null,
+     "I": 0,
+     "J": 0,
+     "K": 6,
+     "L": null,
+     "M": 6,
+     "N": 2.5,
+     "O": 1,
+     "P": 1.5,
+     "Q": 10,
+     "R": 2,
+     "S": 1.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 21,
+     "W": 2.5,
+     "X": 0,
+     "Y": 0,
+     "Z": 82656.25,
+     "AA": null,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "Consultar fabricante",
+     "AG": "Falta carga",
+     "AI": 1.5
+    },
+    {
+     "B": "TUE",
+     "C": 1,
+     "D": "Especial",
+     "E": 0,
+     "F": 12,
+     "G": 3300,
+     "H": null,
+     "I": 3300,
+     "J": 15,
+     "K": 16,
+     "L": 32,
+     "M": 40,
+     "N": 2.5,
+     "O": 1,
+     "P": 10,
+     "Q": 10,
+     "R": 2,
+     "S": 1.5,
+     "T": 10,
+     "U": 10,
+     "V": 50,
+     "W": 10,
+     "X": 0.259090909090909,
+     "Y": 0.259090909090909,
+     "Z": 1322500,
+     "AA": null,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "In > 32 A",
+     "AE": "OK",
+     "AF": "Consultar fabricante",
+     "AG": "REVISAR",
+     "AI": 1.5
+    },
+    {
+     "B": "OCE",
+     "C": 1,
+     "D": "Específico",
+     "E": 0,
+     "F": null,
+     "G": 0,
+     "H": 30000,
+     "I": 30000,
+     "J": 136.363636363636,
+     "K": "> 125",
+     "L": null,
+     "M": "> 125",
+     "N": 2.5,
+     "O": 1,
+     "P": "s/tabla",
+     "Q": 5,
+     "R": 2,
+     "S": 10,
+     "T": "s/tabla",
+     "U": "s/tabla",
+     "V": null,
+     "W": null,
+     "X": null,
+     "Y": null,
+     "Z": null,
+     "AA": null,
+     "AB": "OK",
+     "AC": "NO VERIFICA",
+     "AD": "OK",
+     "AE": "Sin largo",
+     "AF": "Consultar fabricante",
+     "AG": "REVISAR",
+     "AI": 1.5
+    },
+    {
+     "B": "IUG",
+     "C": 1,
+     "D": "General",
+     "E": 0,
+     "F": 15,
+     "G": 0,
+     "H": 3000,
+     "I": 3000,
+     "J": 13.6363636363636,
+     "K": 16,
+     "L": 16,
+     "M": 16,
+     "N": 1.5,
+     "O": 1,
+     "P": 2.5,
+     "Q": 400,
+     "R": 2,
+     "S": 50,
+     "T": 50,
+     "U": 50,
+     "V": 131,
+     "W": 25,
+     "X": 1.98347107438017,
+     "Y": 1.98347107438017,
+     "Z": 33062500,
+     "AA": null,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "Consultar fabricante",
+     "AG": "OK",
+     "AI": 1.5
+    },
+    {
+     "B": "MBTF",
+     "C": 1,
+     "D": "Específico",
+     "E": 0,
+     "F": 15,
+     "G": 0,
+     "H": 500,
+     "I": 500,
+     "J": 2.27272727272727,
+     "K": 6,
+     "L": 20,
+     "M": 6,
+     "N": 1.5,
+     "O": 1,
+     "P": 1.5,
+     "Q": 8,
+     "R": 2,
+     "S": 1.5,
+     "T": 1.5,
+     "U": 1.5,
+     "V": 15,
+     "W": 2.5,
+     "X": 0.214876033057851,
+     "Y": 0.214876033057851,
+     "Z": 29756.25,
+     "AA": null,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "Consultar fabricante",
+     "AG": "OK",
+     "AI": 1.5
+    }
+   ],
+   "sectionalLine": {
+    "B": "Seccional",
+    "C": 1,
+    "D": "Seccional",
+    "E": 39,
+    "F": null,
+    "G": null,
+    "H": null,
+    "I": 41178,
+    "J": 187.172727272727,
+    "K": "> 125",
+    "L": null,
+    "M": "> 125",
+    "N": 2.5,
+    "O": 1,
+    "P": "s/tabla",
+    "Q": null,
+    "R": 1,
+    "S": 1.5,
+    "T": "s/tabla",
+    "U": 10,
+    "V": 50,
+    "W": 10,
+    "X": null,
+    "Y": null,
+    "Z": 1322500,
+    "AA": null,
+    "AB": "OK",
+    "AC": "NO VERIFICA",
+    "AD": "OK",
+    "AE": "Sin largo",
+    "AF": "Consultar fabricante",
+    "AG": "REVISAR",
+    "AI": 1.5
+   },
+   "protections": [
+    {
+     "A": 125,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 125A, Curva C, Icc=> 10 kA A, Clase 3"
+    },
+    {
+     "A": 100,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 100A, Curva C, Icc=> 10 kA A, Clase 3"
+    },
+    {
+     "A": 80,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 80A, Curva C, Icc=> 10 kA A, Clase 3"
+    },
+    {
+     "A": 63,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 63A, Curva C, Icc=> 10 kA A, Clase 3"
+    },
+    {
+     "A": 50,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 50A, Curva C, Icc=> 10 kA A, Clase 3"
+    },
+    {
+     "A": 40,
+     "B": 1,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 40A, Curva C, Icc=> 10 kA A, Clase 3"
+    },
+    {
+     "A": 32,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 32A, Curva C, Icc=> 10 kA A, Clase 3"
+    },
+    {
+     "A": 25,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 25A, Curva C, Icc=> 10 kA A, Clase 3"
+    },
+    {
+     "A": 20,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 20A, Curva C, Icc=> 10 kA A, Clase 3"
+    },
+    {
+     "A": 16,
+     "B": 1,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 16A, Curva C, Icc=> 10 kA A, Clase 3"
+    },
+    {
+     "A": 10,
+     "B": 2,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 10A, Curva C, Icc=> 10 kA A, Clase 3"
+    },
+    {
+     "A": 6,
+     "B": 2,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 6A, Curva C, Icc=> 10 kA A, Clase 3"
+    }
+   ]
+  }
+ },
+ {
+  "name": "single-phase supply above 7 kVA, grade by demand, 30 C, forced sectional breaker",
+  "general": {
+   "voltageSinglePhase": 220,
+   "voltageThreePhase": 380,
+   "ambientTemp": 30,
+   "applySimultaneity": true,
+   "forcedGrade": null
+  },
+  "protections": {
+   "curve": "C",
+   "iccMax": 3000
+  },
+  "circuits": [
+   {
+    "id": "c1",
+    "type": "IUG",
+    "phases": 1,
+    "length": 10,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c2",
+    "type": "TUG",
+    "phases": 1,
+    "length": 15,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c3",
+    "type": "TUG",
+    "phases": 1,
+    "length": 15,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c4",
+    "type": "TUE",
+    "phases": 1,
+    "length": 10,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c5",
+    "type": "TUE",
+    "phases": 1,
+    "length": 12,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   }
+  ],
+  "rooms": [
+   {
+    "name": "Open plan",
+    "type": "SALA",
+    "coverage": "COVERED",
+    "length": 10,
+    "width": 7,
+    "outlets": {
+     "c1": 4,
+     "c2": 6,
+     "c3": 6,
+     "c4": 1,
+     "c5": 1
+    }
+   }
+  ],
+  "sectionalLine": {
+   "phases": 1,
+   "length": 20,
+   "circuitsInConduit": null,
+   "forcedSection": null,
+   "forcedRating": 63
+  },
+  "calculatedBy": "LibreOffice recalculation of the workbook",
+  "expected": {
+   "summary": {
+    "B5": 70,
+    "B6": 0,
+    "B7": 70,
+    "B8": "Medio",
+    "B9": 11396,
+    "B10": "Superior",
+    "B11": "Superior",
+    "B12": "Superior",
+    "B13": 0.7,
+    "B14": 7977.2,
+    "B15": 0,
+    "B16": 7977.2,
+    "B17": 36.26,
+    "B18": "Se recomienda suministro TRIFÁSICO: la carga supera 7 kVA o 32 A (771.9.3.3)",
+    "B19": 3000,
+    "B20": 3000,
+    "B21": 1.15,
+    "B22": 2,
+    "B23": "REVISAR: 2 observación(es)"
+   },
+   "minCircuits": [
+    {
+     "projected": 1,
+     "minimum": 2,
+     "status": "Faltan 1"
+    },
+    {
+     "projected": 2,
+     "minimum": 2,
+     "status": "OK"
+    },
+    {
+     "projected": 2,
+     "minimum": 1,
+     "status": "OK"
+    },
+    {
+     "projected": 5,
+     "minimum": 5,
+     "status": "OK"
+    },
+    {
+     "projected": 5,
+     "minimum": 6,
+     "status": "Faltan 1"
+    }
+   ],
+   "rooms": [
+    {
+     "C": "SALA",
+     "E": 70,
+     "F": 10,
+     "G": 4,
+     "H": 4,
+     "I": 12,
+     "J": 12,
+     "K": 1,
+     "L": 2,
+     "M": null,
+     "N": "OK"
+    }
+   ],
+   "circuits": [
+    {
+     "B": "IUG",
+     "C": 1,
+     "D": "General",
+     "E": 4,
+     "F": 15,
+     "G": 396,
+     "H": null,
+     "I": 396,
+     "J": 1.8,
+     "K": 6,
+     "L": 16,
+     "M": 6,
+     "N": 1.5,
+     "O": 1.15,
+     "P": 1.5,
+     "Q": 10,
+     "R": 2,
+     "S": 1.5,
+     "T": 1.5,
+     "U": 1.5,
+     "V": 17.25,
+     "W": 2.5,
+     "X": 0.212727272727273,
+     "Y": 1.00385454545455,
+     "Z": 29756.25,
+     "AA": 18000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    },
+    {
+     "B": "TUG",
+     "C": 1,
+     "D": "General",
+     "E": 6,
+     "F": 15,
+     "G": 2200,
+     "H": null,
+     "I": 2200,
+     "J": 10,
+     "K": 10,
+     "L": 20,
+     "M": 10,
+     "N": 2.5,
+     "O": 1.15,
+     "P": 1.5,
+     "Q": 15,
+     "R": 2,
+     "S": 1.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 24.15,
+     "W": 2.5,
+     "X": 1.02272727272727,
+     "Y": 1.81385454545455,
+     "Z": 82656.25,
+     "AA": 18000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    },
+    {
+     "B": "TUG",
+     "C": 1,
+     "D": "General",
+     "E": 6,
+     "F": 15,
+     "G": 2200,
+     "H": null,
+     "I": 2200,
+     "J": 10,
+     "K": 10,
+     "L": 20,
+     "M": 10,
+     "N": 2.5,
+     "O": 1.15,
+     "P": 1.5,
+     "Q": 15,
+     "R": 2,
+     "S": 1.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 24.15,
+     "W": 2.5,
+     "X": 1.02272727272727,
+     "Y": 1.81385454545455,
+     "Z": 82656.25,
+     "AA": 18000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    },
+    {
+     "B": "TUE",
+     "C": 1,
+     "D": "Especial",
+     "E": 1,
+     "F": 12,
+     "G": 3300,
+     "H": null,
+     "I": 3300,
+     "J": 15,
+     "K": 16,
+     "L": 32,
+     "M": 16,
+     "N": 2.5,
+     "O": 1.15,
+     "P": 1.5,
+     "Q": 10,
+     "R": 2,
+     "S": 1.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 24.15,
+     "W": 2.5,
+     "X": 1.02272727272727,
+     "Y": 1.81385454545455,
+     "Z": 82656.25,
+     "AA": 18000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    },
+    {
+     "B": "TUE",
+     "C": 1,
+     "D": "Especial",
+     "E": 1,
+     "F": 12,
+     "G": 3300,
+     "H": null,
+     "I": 3300,
+     "J": 15,
+     "K": 16,
+     "L": 32,
+     "M": 16,
+     "N": 2.5,
+     "O": 1.15,
+     "P": 1.5,
+     "Q": 12,
+     "R": 2,
+     "S": 2.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 24.15,
+     "W": 2.5,
+     "X": 1.22727272727273,
+     "Y": 2.0184,
+     "Z": 82656.25,
+     "AA": 18000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 1.5
+    }
+   ],
+   "sectionalLine": {
+    "B": "Seccional",
+    "C": 1,
+    "D": "Seccional",
+    "E": 18,
+    "F": null,
+    "G": null,
+    "H": null,
+    "I": 7977.2,
+    "J": 36.26,
+    "K": 40,
+    "L": null,
+    "M": 63,
+    "N": 2.5,
+    "O": 1.15,
+    "P": 16,
+    "Q": 20,
+    "R": 1,
+    "S": 16,
+    "T": 16,
+    "U": 16,
+    "V": 75.9,
+    "W": 16,
+    "X": 0.791127272727273,
+    "Y": 0.791127272727273,
+    "Z": 3385600,
+    "AA": null,
+    "AB": "OK",
+    "AC": "OK",
+    "AD": "OK",
+    "AE": "OK",
+    "AF": "Consultar fabricante",
+    "AG": "OK",
+    "AI": 1.5
+   },
+   "protections": [
+    {
+     "A": 125,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 125A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 100,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 100A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 80,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 80A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 63,
+     "B": 0,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 63A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 50,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 50A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 40,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 40A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 32,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 32A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 25,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 25A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 20,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 2,
+     "K": "IEC 60898, 20A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 16,
+     "B": 2,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 16A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 10,
+     "B": 2,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 10A, Curva C, Icc=3000 A, Clase 3"
+    },
+    {
+     "A": 6,
+     "B": 1,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 6A, Curva C, Icc=3000 A, Clase 3"
+    }
+   ]
+  }
+ },
+ {
+  "name": "specific circuits, mixed single and three-phase, curve B, 6 kA, 25 C",
+  "general": {
+   "voltageSinglePhase": 220,
+   "voltageThreePhase": 380,
+   "ambientTemp": 25,
+   "applySimultaneity": false,
+   "forcedGrade": null
+  },
+  "protections": {
+   "curve": "B",
+   "iccMax": 6000
+  },
+  "circuits": [
+   {
+    "id": "c1",
+    "type": "ITE",
+    "phases": 3,
+    "length": 40,
+    "knownLoadVA": 6000,
+    "circuitsInConduit": 3,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c2",
+    "type": "ACU",
+    "phases": 1,
+    "length": 20,
+    "knownLoadVA": 4000,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c3",
+    "type": "ATE",
+    "phases": 1,
+    "length": 10,
+    "knownLoadVA": 2000,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c4",
+    "type": "MBTS",
+    "phases": 1,
+    "length": 5,
+    "knownLoadVA": 100,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c5",
+    "type": "IUE",
+    "phases": 1,
+    "length": 30,
+    "knownLoadVA": null,
+    "circuitsInConduit": null,
+    "forcedSection": null,
+    "forcedRating": null
+   },
+   {
+    "id": "c6",
+    "type": "TUG",
+    "phases": 1,
+    "length": 12,
+    "knownLoadVA": null,
+    "circuitsInConduit": 2,
+    "forcedSection": null,
+    "forcedRating": null
+   }
+  ],
+  "rooms": [
+   {
+    "name": "Workshop",
+    "type": "SALA",
+    "coverage": "COVERED",
+    "length": 5,
+    "width": 5,
+    "outlets": {
+     "c1": 12,
+     "c5": 10,
+     "c6": 5
+    }
+   }
+  ],
+  "sectionalLine": {
+   "phases": 3,
+   "length": 8,
+   "circuitsInConduit": null,
+   "forcedSection": null,
+   "forcedRating": null
+  },
+  "calculatedBy": "LibreOffice recalculation of the workbook",
+  "expected": {
+   "summary": {
+    "B5": 25,
+    "B6": 0,
+    "B7": 25,
+    "B8": "Mínimo",
+    "B9": 5500,
+    "B10": "Medio",
+    "B11": "Medio",
+    "B12": "Medio",
+    "B13": 1,
+    "B14": 5500,
+    "B15": 12100,
+    "B16": 17600,
+    "B17": 26.7404335203616,
+    "B18": "Suministro trifásico admisible (771.9.3.3)",
+    "B19": 6000,
+    "B20": 6000,
+    "B21": 1.22,
+    "B22": 3,
+    "B23": "REVISAR: 3 observación(es)"
+   },
+   "minCircuits": [
+    {
+     "projected": 0,
+     "minimum": 1,
+     "status": "Faltan 1"
+    },
+    {
+     "projected": 1,
+     "minimum": 1,
+     "status": "OK"
+    },
+    {
+     "projected": 0,
+     "minimum": 0,
+     "status": "OK"
+    },
+    {
+     "projected": 2,
+     "minimum": 3,
+     "status": "Faltan 1"
+    },
+    {
+     "projected": 6,
+     "minimum": 3,
+     "status": "OK"
+    }
+   ],
+   "rooms": [
+    {
+     "C": "SALA",
+     "E": 25,
+     "F": 5,
+     "G": 2,
+     "H": 0,
+     "I": 5,
+     "J": 5,
+     "K": 0,
+     "L": 0,
+     "M": null,
+     "N": "Faltan: 2 IUG"
+    }
+   ],
+   "circuits": [
+    {
+     "B": "ITE",
+     "C": 3,
+     "D": "Específico",
+     "E": 12,
+     "F": null,
+     "G": 0,
+     "H": 6000,
+     "I": 6000,
+     "J": 9.11605688194146,
+     "K": 10,
+     "L": null,
+     "M": 10,
+     "N": 2.5,
+     "O": 0.854,
+     "P": 1.5,
+     "Q": 40,
+     "R": 2,
+     "S": 2.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 15.372,
+     "W": 2.5,
+     "X": 1.24653739612188,
+     "Y": 1.56343490304709,
+     "Z": 82656.25,
+     "AA": 35000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 2.5
+    },
+    {
+     "B": "ACU",
+     "C": 1,
+     "D": "Específico",
+     "E": 0,
+     "F": null,
+     "G": 0,
+     "H": 4000,
+     "I": 4000,
+     "J": 18.1818181818182,
+     "K": 20,
+     "L": null,
+     "M": 20,
+     "N": 2.5,
+     "O": 1.22,
+     "P": 2.5,
+     "Q": 20,
+     "R": 2,
+     "S": 4,
+     "T": 4,
+     "U": 4,
+     "V": 34.16,
+     "W": 4,
+     "X": 1.65289256198347,
+     "Y": 1.96979006890868,
+     "Z": 211600,
+     "AA": 45000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 2.5
+    },
+    {
+     "B": "ATE",
+     "C": 1,
+     "D": "Específico",
+     "E": 0,
+     "F": 15,
+     "G": 0,
+     "H": 2000,
+     "I": 2000,
+     "J": 9.09090909090909,
+     "K": 10,
+     "L": null,
+     "M": 10,
+     "N": 2.5,
+     "O": 1.22,
+     "P": 1.5,
+     "Q": 10,
+     "R": 2,
+     "S": 1.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 25.62,
+     "W": 2.5,
+     "X": 0.619834710743802,
+     "Y": 0.936732217669009,
+     "Z": 82656.25,
+     "AA": 35000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 2.5
+    },
+    {
+     "B": "MBTS",
+     "C": 1,
+     "D": "Específico",
+     "E": 0,
+     "F": null,
+     "G": 0,
+     "H": 100,
+     "I": 100,
+     "J": 0.454545454545455,
+     "K": 6,
+     "L": null,
+     "M": 6,
+     "N": 2.5,
+     "O": 1.22,
+     "P": 1.5,
+     "Q": 5,
+     "R": 2,
+     "S": 1.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 25.62,
+     "W": 2.5,
+     "X": 0.015495867768595,
+     "Y": 0.332393374693803,
+     "Z": 82656.25,
+     "AA": 35000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 2.5
+    },
+    {
+     "B": "IUE",
+     "C": 1,
+     "D": "Especial",
+     "E": 10,
+     "F": 12,
+     "G": 3300,
+     "H": null,
+     "I": 3300,
+     "J": 15,
+     "K": 16,
+     "L": 32,
+     "M": 16,
+     "N": 2.5,
+     "O": 1.22,
+     "P": 1.5,
+     "Q": 30,
+     "R": 2,
+     "S": 6,
+     "T": 6,
+     "U": 6,
+     "V": 43.92,
+     "W": 6,
+     "X": 1.32954545454545,
+     "Y": 1.64644296147066,
+     "Z": 476100,
+     "AA": 35000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 2.5
+    },
+    {
+     "B": "TUG",
+     "C": 1,
+     "D": "General",
+     "E": 5,
+     "F": 15,
+     "G": 2200,
+     "H": null,
+     "I": 2200,
+     "J": 10,
+     "K": 10,
+     "L": 20,
+     "M": 10,
+     "N": 2.5,
+     "O": 0.976,
+     "P": 1.5,
+     "Q": 12,
+     "R": 2,
+     "S": 1.5,
+     "T": 2.5,
+     "U": 2.5,
+     "V": 20.496,
+     "W": 2.5,
+     "X": 0.818181818181818,
+     "Y": 1.13507932510703,
+     "Z": 82656.25,
+     "AA": 35000,
+     "AB": "OK",
+     "AC": "OK",
+     "AD": "OK",
+     "AE": "OK",
+     "AF": "OK",
+     "AG": "OK",
+     "AI": 2.5
+    }
+   ],
+   "sectionalLine": {
+    "B": "Seccional",
+    "C": 3,
+    "D": "Seccional",
+    "E": 27,
+    "F": null,
+    "G": null,
+    "H": null,
+    "I": 17600,
+    "J": 26.7404335203616,
+    "K": 32,
+    "L": null,
+    "M": 32,
+    "N": 2.5,
+    "O": 1.22,
+    "P": 6,
+    "Q": 8,
+    "R": 1,
+    "S": 2.5,
+    "T": 6,
+    "U": 6,
+    "V": 39.04,
+    "W": 6,
+    "X": 0.316897506925208,
+    "Y": 0.316897506925208,
+    "Z": 476100,
+    "AA": 45000,
+    "AB": "OK",
+    "AC": "OK",
+    "AD": "OK",
+    "AE": "OK",
+    "AF": "OK",
+    "AG": "OK",
+    "AI": 2.5
+   },
+   "protections": [
+    {
+     "A": 125,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 125A, Curva B, Icc=6000 A, Clase 3"
+    },
+    {
+     "A": 100,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 100A, Curva B, Icc=6000 A, Clase 3"
+    },
+    {
+     "A": 80,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 80A, Curva B, Icc=6000 A, Clase 3"
+    },
+    {
+     "A": 63,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 63A, Curva B, Icc=6000 A, Clase 3"
+    },
+    {
+     "A": 50,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 50A, Curva B, Icc=6000 A, Clase 3"
+    },
+    {
+     "A": 40,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 40A, Curva B, Icc=6000 A, Clase 3"
+    },
+    {
+     "A": 32,
+     "B": 0,
+     "C": 0,
+     "E": 1,
+     "G": 4,
+     "K": "IEC 60898, 32A, Curva B, Icc=6000 A, Clase 3"
+    },
+    {
+     "A": 25,
+     "B": 0,
+     "C": 0,
+     "E": 0,
+     "G": 4,
+     "K": "IEC 60898, 25A, Curva B, Icc=6000 A, Clase 3"
+    },
+    {
+     "A": 20,
+     "B": 1,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 20A, Curva B, Icc=6000 A, Clase 3"
+    },
+    {
+     "A": 16,
+     "B": 1,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 16A, Curva B, Icc=6000 A, Clase 3"
+    },
+    {
+     "A": 10,
+     "B": 3,
+     "C": 1,
+     "E": 1,
+     "G": "2 y 4",
+     "K": "IEC 60898, 10A, Curva B, Icc=6000 A, Clase 3"
+    },
+    {
+     "A": 6,
+     "B": 1,
+     "C": 0,
+     "E": 1,
+     "G": 2,
+     "K": "IEC 60898, 6A, Curva B, Icc=6000 A, Clase 3"
+    }
+   ]
+  }
+ }
+]

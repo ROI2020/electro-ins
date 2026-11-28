@@ -1,0 +1,24 @@
+# Electro Ins — robots.txt
+# Buscadores y asistentes de IA: todo el sitio es público (landing, servicios y herramienta).
+
+User-agent: *
+Allow: /
+
+# Buscadores e IA (GEO): permitidos explícitamente para que puedan citar el sitio.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+Allow: /
+
+Sitemap: %SITE_URL%/sitemap.xml
