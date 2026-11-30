@@ -1,7 +1,7 @@
 {
   "name": "electro-ins-frontend",
   "version": "0.1.0",
-  "description": "Electro Ins - web front end (static files + a small Node server to serve them)",
+  "description": "Electroins - web front end (static files + a small Node server to serve them)",
   "private": true,
   "type": "module",
   "main": "server.js",

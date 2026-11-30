@@ -1,9 +1,9 @@
-# Electro Ins
+# Electroins
 
-> Electro Ins es un electricista registrado que trabaja en la Ciudad Autónoma de Buenos Aires (CABA, Argentina). Diseña, ejecuta y certifica instalaciones eléctricas de hasta 10.000 VA según la reglamentación AEA 90364-7-771 (viviendas, oficinas y locales). El sitio ofrece además una herramienta online gratuita, "Mi Instalación", para verificar si una casa o departamento tiene los circuitos y bocas mínimas que exige la norma.
+> Electroins es un electricista registrado que trabaja en la Ciudad Autónoma de Buenos Aires (CABA, Argentina). Diseña, ejecuta y certifica instalaciones eléctricas de hasta 10.000 VA según la reglamentación AEA 90364-7-771 (viviendas, oficinas y locales). El sitio ofrece además una herramienta online gratuita, "Mi Instalación", para verificar si una casa o departamento tiene los circuitos y bocas mínimas que exige la norma.
 
 ## Datos clave
-- Nombre: Electro Ins
+- Nombre: Electroins
 - Rubro: electricista registrado (instalaciones eléctricas residenciales y comerciales)
 - Zona de trabajo: %AREA%
 - Norma de referencia: AEA 90364-7-771 (Asociación Electrotécnica Argentina)
@@ -14,7 +14,7 @@
 ## Servicios
 - Diseño de instalaciones: proyecto eléctrico completo según AEA 90364 para viviendas, locales comerciales y oficinas de hasta 10.000 VA.
 - Ejecución de obras: instalación nueva o remodelación completa; cableado, tableros, puesta a tierra, iluminación y tomacorrientes.
-- Revisión de tableros: verificación de térmicas y disyuntores para cada circuito.
+- Revisión de tableros: verificación de térmicas e interruptores diferenciales (disyuntores) para cada circuito.
 - Verificación y certificación: inspección de instalaciones existentes, medición de puesta a tierra y certificado de instalación para trámites y seguros.
 
 ## Herramienta gratuita "Mi Instalación"
@@ -28,7 +28,7 @@
 - [Inicio](%SITE_URL%/): servicios, cómo funciona, preguntas frecuentes y contacto.
 - [Verificá tu instalación](%SITE_URL%/verificar-instalacion/): herramienta online gratuita.
 - [Certificado de instalación eléctrica](%SITE_URL%/certificado-instalacion-electrica/): Inspección, medición de puesta a tierra y certificado de instalación eléctrica en CABA para trámites, seguros y alquileres. Instalaciones de hasta 10.000 VA.
-- [Revisión de tablero eléctrico](%SITE_URL%/revision-tablero-electrico/): ¿Se te corta la luz porque salta la térmica o el disyuntor? Qué significa cada uno, qué podés revisar vos y cuándo llamar a un electricista registrado en CABA.
+- [Revisión de tablero eléctrico](%SITE_URL%/revision-tablero-electrico/): ¿Se te corta la luz porque salta la térmica o el interruptor diferencial (disyuntor)? Qué significa cada uno, qué podés revisar vos y cuándo llamar a un electricista registrado en CABA.
 - [Instalación eléctrica para aire acondicionado](%SITE_URL%/instalacion-aire-acondicionado/): Circuito y tomacorriente para aire acondicionado en CABA: cuándo hace falta un circuito propio, qué protección lleva y por qué no conviene usar un enchufe común.
 - [Puesta a tierra](%SITE_URL%/puesta-a-tierra/): Puesta a tierra en CABA: para qué sirve, señales de que tu casa no tiene una que funcione, medición con instrumento e instalación o mejora de la jabalina.
 
@@ -39,7 +39,7 @@
 - ¿La verificación online reemplaza a un electricista? No. El resultado es orientativo y sirve para saber si hay algo para revisar. El proyecto, la medición de puesta a tierra y el certificado los tiene que hacer y firmar un electricista habilitado.
 - ¿La herramienta sirve para locales u oficinas? La verificación online está pensada para viviendas: casas y departamentos. Para locales y oficinas hago el proyecto y la revisión en persona.
 - ¿La herramienta tiene costo o pide registrarse? No. Es gratuita, no pide registro y los datos que cargás quedan guardados solo en tu navegador.
-- ¿Cuándo conviene revisar la instalación eléctrica? Cuando comprás o alquilás una casa, antes de sumar equipos de mucho consumo (aire acondicionado, horno, termotanque eléctrico), si saltan seguido las térmicas o el disyuntor, si la instalación es vieja o no tiene puesta a tierra, o si te piden un certificado para un trámite o un seguro.
+- ¿Cuándo conviene revisar la instalación eléctrica? Cuando comprás o alquilás una casa, antes de sumar equipos de mucho consumo (aire acondicionado, horno, termotanque eléctrico), si saltan seguido las térmicas o el interruptor diferencial (disyuntor), si la instalación es vieja o no tiene puesta a tierra, o si te piden un certificado para un trámite o un seguro.
 - ¿En qué zona trabajás? Por ahora trabajo en la Ciudad Autónoma de Buenos Aires (CABA). Escribime por WhatsApp con tu barrio y lo que necesitás y coordinamos una visita.
 - ¿Cómo pido un presupuesto? Por WhatsApp. Si usaste la herramienta online, mandame el resumen que genera y te paso un presupuesto detallado sin compromiso.
 
@@ -51,9 +51,9 @@
 
 ## Revisión de tablero eléctrico
 - ¿Puedo poner una térmica más grande para que no salte? No. La térmica se elige según el cable que protege: si ponés una de más amperes, el cable puede recalentarse antes de que corte. Si salta seguido, hay que repartir la carga en más circuitos o revisar la instalación.
-- ¿Por qué salta el disyuntor cuando llueve? Porque el agua o la humedad llegan a alguna caja, toma o artefacto exterior y generan una fuga a tierra. El disyuntor hace bien en cortar: hay que encontrar dónde entra la humedad y sellar o reemplazar esa parte.
-- ¿Cada cuánto conviene probar el disyuntor? Los fabricantes recomiendan apretar el botón de prueba periódicamente, por ejemplo una vez por mes. Si al apretarlo no corta, el disyuntor no está protegiendo y hay que cambiarlo.
-- Mi casa no tiene disyuntor, ¿es grave? La reglamentación AEA exige interruptor diferencial porque es lo que protege a las personas ante una descarga. Si tu tablero no lo tiene, conviene agregarlo cuanto antes, junto con una verificación de la puesta a tierra.
+- ¿Por qué salta el interruptor diferencial (disyuntor) cuando llueve? Porque el agua o la humedad llegan a alguna caja, toma o artefacto exterior y generan una fuga a tierra. El interruptor diferencial (disyuntor) hace bien en cortar: hay que encontrar dónde entra la humedad y sellar o reemplazar esa parte.
+- ¿Cada cuánto conviene probar el interruptor diferencial (disyuntor)? Los fabricantes recomiendan apretar el botón de prueba periódicamente, por ejemplo una vez por mes. Si al apretarlo no corta, el interruptor diferencial (disyuntor) no está protegiendo y hay que cambiarlo.
+- Mi casa no tiene interruptor diferencial (disyuntor), ¿es grave? La reglamentación AEA exige interruptor diferencial porque es lo que protege a las personas ante una descarga. Si tu tablero no lo tiene, conviene agregarlo cuanto antes, junto con una verificación de la puesta a tierra.
 
 ## Instalación eléctrica para aire acondicionado
 - ¿Puedo enchufar el aire en cualquier toma? No es recomendable. Un toma de uso general comparte el circuito con otros artefactos y no está pensado para el consumo sostenido de un aire. Lo correcto es un toma de uso especial o un circuito exclusivo, según la potencia del equipo.
@@ -61,6 +61,6 @@
 - ¿Puedo poner dos equipos en el mismo circuito? Depende de la potencia de cada uno y del circuito. En general, cada equipo de potencia media o alta va en su propio circuito para que una falla o una sobrecarga no afecte al otro.
 
 ## Puesta a tierra
-- ¿El disyuntor reemplaza a la puesta a tierra? No, se complementan. La puesta a tierra le da un camino a la corriente de falla y el disyuntor la detecta y corta. Sin tierra, el disyuntor puede actuar recién cuando la corriente ya pasa por una persona.
+- ¿El interruptor diferencial (disyuntor) reemplaza a la puesta a tierra? No, se complementan. La puesta a tierra le da un camino a la corriente de falla y el interruptor diferencial (disyuntor) la detecta y corta. Sin tierra, el interruptor diferencial puede actuar recién cuando la corriente ya pasa por una persona.
 - ¿Qué valor tiene que dar la medición? La reglamentación fija valores máximos según cómo esté protegida la instalación. En la visita mido la resistencia y te digo si cumple o qué hay que mejorar.
 - ¿Cada cuánto conviene medirla? Al certificar la instalación, después de una reforma y cada tanto como control, porque la jabalina y sus conexiones se deterioran con el tiempo y la humedad del terreno.

@@ -21,19 +21,20 @@ const COVERAGE_LABELS = {
   'SEMI_COVERED': 'Semicubierto (galería, balcón)',
 };
 
-const CIRCUIT_TYPE_INFO = {
-  'IUG': { label: 'Iluminación', icon: '💡', desc: 'Luces de techo, pared, apliques', cls: 'iug' },
-  'TUG': { label: 'Tomacorrientes generales', icon: '🔌', desc: 'Enchufes comunes (TV, cargadores, etc.)', cls: 'tug' },
-  'IUE': { label: 'Iluminación especial', icon: '💡', desc: 'Iluminación de uso especial', cls: 'iug' },
-  'TUE': { label: 'Tomacorrientes especiales', icon: '⚡', desc: 'Electrodomésticos grandes (horno, lavarropas)', cls: 'tue' },
-  'MBTF': { label: 'Muy baja tensión funcional', icon: '⚙️', desc: 'Fuentes de muy baja tensión', cls: 'other' },
-  'APM': { label: 'Pequeños motores', icon: '⚙️', desc: 'Alimentación de pequeños motores', cls: 'other' },
-  'ATE': { label: 'Tensión estabilizada', icon: '⚙️', desc: 'Alimentación tensión estabilizada', cls: 'other' },
-  'MBTS': { label: 'Muy baja tensión s/tierra', icon: '⚙️', desc: 'Circuito sin puesta a tierra', cls: 'other' },
-  'ACU': { label: 'Carga única', icon: '⚙️', desc: 'Alimentación de carga única', cls: 'other' },
-  'ITE': { label: 'Iluminación trifásica', icon: '💡', desc: 'Iluminación trifásica específica', cls: 'other' },
-  'OCE': { label: 'Otro circuito específico', icon: '⚙️', desc: 'Otros circuitos específicos', cls: 'other' },
+const SIMPLE_CIRCUITS = {
+  'IUG':  { label: 'Iluminación',             icon: '💡',   desc: 'Luces de techo, pared, apliques',             cls: 'iug', api: 'IUG' },
+  'TUG':  { label: 'Tomacorrientes generales', icon: '🔌',   desc: 'Enchufes comunes (TV, cargadores, etc.)',     cls: 'tug', api: 'TUG' },
+  'COMB': { label: 'Circuito combinado',       icon: '💡🔌', desc: 'Iluminación + tomas en el mismo circuito',    cls: 'tug', api: 'TUG' },
+  'TUE':  { label: 'Otros',                   icon: '⚡',   desc: 'Aire acondicionado, horno, lavarropas, etc.', cls: 'tue', api: 'TUE' },
 };
+
+function sKey(circuit) {
+  const k = circuit._sk;
+  if (k && SIMPLE_CIRCUITS[k]) return k;
+  if (SIMPLE_CIRCUITS[circuit.type]) return circuit.type;
+  return 'TUE';
+}
+function sInfo(circuit) { return SIMPLE_CIRCUITS[sKey(circuit)]; }
 
 // ---- Rooms
 
@@ -107,13 +108,12 @@ function renderCircuits() {
   const container = $('#simple-circuits-container');
   if (!container || !app.ref) return;
 
-  const typeOptions = app.ref.circuitTypes.map((t) => {
-    const info = CIRCUIT_TYPE_INFO[t.code];
-    return { value: t.code, label: info ? `${info.icon} ${info.label}` : t.designationEs || t.designationEn };
-  });
+  const typeOptions = Object.entries(SIMPLE_CIRCUITS).map(([key, info]) => ({
+    value: key, label: `${info.icon} ${info.label}`,
+  }));
 
   const cards = app.project.circuits.map((circuit, index) => {
-    const info = CIRCUIT_TYPE_INFO[circuit.type] || { label: circuit.type, icon: '⚙️', desc: '', cls: 'other' };
+    const info = sInfo(circuit);
     return h('div', { class: 'simple-circuit' },
       h('div', { class: 'simple-circuit__head' },
         h('span', { class: `simple-circuit__icon simple-circuit__icon--${info.cls}` }, info.icon),
@@ -132,8 +132,13 @@ function renderCircuits() {
       }, '×'),
       h('div', { class: 'simple-circuit__fields' },
         field('Tipo de circuito', selectInput({
-          value: circuit.type, label: `Tipo de circuito ${index + 1}`, options: typeOptions,
-          onValue: (v) => { circuit.type = v; renderCircuits(); renderOutlets(); changed(); },
+          value: sKey(circuit), label: `Tipo de circuito ${index + 1}`, options: typeOptions,
+          onValue: (v) => {
+            const t = SIMPLE_CIRCUITS[v];
+            circuit.type = t ? t.api : v;
+            circuit._sk = v;
+            renderCircuits(); renderOutlets(); changed();
+          },
         })),
       ),
     );
@@ -159,14 +164,8 @@ function renderOutlets() {
     return;
   }
 
-  const circuitLabel = (c, i) => {
-    const info = CIRCUIT_TYPE_INFO[c.type];
-    return info ? `C${i + 1} ${info.icon}` : `C${i + 1}`;
-  };
-  const circuitSub = (c) => {
-    const info = CIRCUIT_TYPE_INFO[c.type];
-    return info ? info.label : c.type;
-  };
+  const circuitLabel = (c, i) => `C${i + 1} ${sInfo(c).icon}`;
+  const circuitSub = (c) => sInfo(c).label;
 
   const head = h('thead', null, h('tr', null,
     h('th', null, 'Habitación'),
@@ -352,8 +351,7 @@ function updateWhatsAppLink() {
   if (app.project.circuits.length > 0) {
     lines.push(`*Circuitos (${app.project.circuits.length}):*`);
     for (const [i, c] of app.project.circuits.entries()) {
-      const info = CIRCUIT_TYPE_INFO[c.type];
-      lines.push(`- C${i + 1}: ${info ? info.label : c.type}`);
+      lines.push(`- C${i + 1}: ${sInfo(c).label}`);
     }
     lines.push('');
   }
@@ -365,11 +363,10 @@ function updateWhatsAppLink() {
       lines.push('*Bocas:*');
       for (const [i, room] of app.project.rooms.entries()) {
         const parts = [];
-        for (const [ci, c] of app.project.circuits.entries()) {
+        for (const c of app.project.circuits) {
           const n = room.outlets[c.id];
           if (n > 0) {
-            const info = CIRCUIT_TYPE_INFO[c.type];
-            parts.push(`${n} ${info ? info.label.toLowerCase() : `C${ci + 1}`}`);
+            parts.push(`${n} ${sInfo(c).label.toLowerCase()}`);
           }
         }
         if (parts.length > 0) {
@@ -443,13 +440,12 @@ export function initSimple() {
   });
 
   $('#btn-simple-add-circuit').addEventListener('click', () => {
-    const usedTypes = new Set(app.project.circuits.map((c) => c.type));
-    let defaultType = 'IUG';
-    if (usedTypes.has('IUG') && !usedTypes.has('TUG')) defaultType = 'TUG';
-    else if (usedTypes.has('IUG') && usedTypes.has('TUG') && !usedTypes.has('TUE')) defaultType = 'TUE';
-    else if (usedTypes.has('IUG') && usedTypes.has('TUG') && usedTypes.has('TUE')) defaultType = 'TUG';
+    const usedKeys = new Set(app.project.circuits.map((c) => sKey(c)));
+    let dk = 'IUG';
+    if (usedKeys.has('IUG') && !usedKeys.has('TUG')) dk = 'TUG';
+    else if (usedKeys.has('IUG') && usedKeys.has('TUG')) dk = 'TUG';
 
-    app.project.circuits.push(newCircuit(defaultType));
+    app.project.circuits.push(newCircuit(SIMPLE_CIRCUITS[dk].api, { _sk: dk }));
     renderCircuits();
     renderOutlets();
     changed();
