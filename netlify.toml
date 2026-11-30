@@ -6,6 +6,13 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# El subdominio de Netlify redirige al dominio propio (las vistas previas usan otros nombres y no se tocan)
+[[redirects]]
+  from = "https://electroins.netlify.app/*"
+  to = "https://electroins.com.ar/:splat"
+  status = 301
+  force = true
+
 # URLs viejas -> nuevas (301 permanentes)
 [[redirects]]
   from = "/app.html"

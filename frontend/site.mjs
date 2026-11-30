@@ -7,6 +7,8 @@
 //   %WA_DISPLAY%  11-5755-5865           %WA_INTL% +54 9 11 5755-5865
 //   %WA_LINK%     https://wa.me/<número>?text=<mensaje por defecto>
 //   %AREA%        zona de trabajo
+//   %HOURS%       horarios de atención      %BARRIOS% barrios de preferencia
+//   %PAYMENT%     medios de pago
 // En .html además:
 //   <!--#include nombre -->  -> contenido de frontend/partials/nombre.html
 //   gtag de GA4 antes de </head> si hay un ID válido (G-XXXXXXX)
@@ -37,6 +39,9 @@ export function createRenderer({ siteUrl, ga4Id = null, noindex = false }) {
     WA_INTL: config.whatsappIntl,
     WA_LINK: `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(config.whatsappText)}`,
     AREA: config.area,
+    HOURS: config.hours,
+    BARRIOS: config.neighborhoods,
+    PAYMENT: config.payment,
   };
   const gtag = ga4
     ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${ga4}"></script>\n` +
@@ -53,7 +58,7 @@ export function createRenderer({ siteUrl, ga4Id = null, noindex = false }) {
     if (!TEMPLATED.has(ext)) return content;
     let text = content.toString('utf8');
     if (ext === '.html') text = includePartials(text);
-    text = text.replace(/%(SITE_URL|WA_NUMBER|WA_TEL|WA_DISPLAY|WA_INTL|WA_LINK|AREA)%/g, (_, key) => values[key]);
+    text = text.replace(/%(SITE_URL|WA_NUMBER|WA_TEL|WA_DISPLAY|WA_INTL|WA_LINK|AREA|HOURS|BARRIOS|PAYMENT)%/g, (_, key) => values[key]);
     if (ext === '.html') {
       if (gtag) text = text.replace('</head>', gtag);
       if (noindex) text = text.replace(/<meta name="robots" content="[^"]*">/, '<meta name="robots" content="noindex, nofollow">');

@@ -1,4 +1,4 @@
-# Electro Ins — robots.txt
+# Electroins — robots.txt
 # Buscadores y asistentes de IA: todo el sitio es público (landing, servicios y herramienta).
 
 User-agent: *
