@@ -3,11 +3,11 @@
 //
 // En .html, .txt, .xml, .webmanifest y .js reemplaza:
 //   %SITE_URL%    URL pública sin barra final (canónicas, sitemap, og, JSON-LD, llms.txt)
-//   %WA_NUMBER%   5491157555865          %WA_TEL%  +5491157555865
-//   %WA_DISPLAY%  11-5755-5865           %WA_INTL% +54 9 11 5755-5865
+//   %WA_NUMBER%   5491158468437          %WA_TEL%  +5491158468437
+//   %WA_DISPLAY%  11-5846-8437           %WA_INTL% +54 9 11 5846-8437
 //   %WA_LINK%     https://wa.me/<número>?text=<mensaje por defecto>
 //   %AREA%        zona de trabajo
-//   %HOURS%       horarios de atención      %BARRIOS% barrios de preferencia
+//   %HOURS%       horarios de atención
 //   %PAYMENT%     medios de pago
 // En .html además:
 //   <!--#include nombre -->  -> contenido de frontend/partials/nombre.html
@@ -40,7 +40,6 @@ export function createRenderer({ siteUrl, ga4Id = null, noindex = false }) {
     WA_LINK: `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(config.whatsappText)}`,
     AREA: config.area,
     HOURS: config.hours,
-    BARRIOS: config.neighborhoods,
     PAYMENT: config.payment,
   };
   const gtag = ga4
@@ -58,7 +57,7 @@ export function createRenderer({ siteUrl, ga4Id = null, noindex = false }) {
     if (!TEMPLATED.has(ext)) return content;
     let text = content.toString('utf8');
     if (ext === '.html') text = includePartials(text);
-    text = text.replace(/%(SITE_URL|WA_NUMBER|WA_TEL|WA_DISPLAY|WA_INTL|WA_LINK|AREA|HOURS|BARRIOS|PAYMENT)%/g, (_, key) => values[key]);
+    text = text.replace(/%(SITE_URL|WA_NUMBER|WA_TEL|WA_DISPLAY|WA_INTL|WA_LINK|AREA|HOURS|PAYMENT)%/g, (_, key) => values[key]);
     if (ext === '.html') {
       if (gtag) text = text.replace('</head>', gtag);
       if (noindex) text = text.replace(/<meta name="robots" content="[^"]*">/, '<meta name="robots" content="noindex, nofollow">');

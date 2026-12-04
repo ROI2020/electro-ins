@@ -5,7 +5,7 @@
 ## Datos clave
 - Nombre: Electroins
 - Rubro: electricista registrado (instalaciones eléctricas residenciales y comerciales)
-- Zona de trabajo: %AREA%; barrios de preferencia: %BARRIOS% (San Nicolás (Microcentro), Monserrat, Balvanera (Once y Congreso), San Cristóbal, Almagro, Boedo, Caballito, Parque Chacabuco, Flores, Floresta)
+- Zona de trabajo: %AREA%
 - Horarios de atención: %HOURS%
 - Rango de precios: económico
 - Medios de pago: %PAYMENT%
@@ -43,7 +43,7 @@
 - ¿La herramienta sirve para locales u oficinas? La verificación online está pensada para viviendas: casas y departamentos. Para locales y oficinas hago el proyecto y la revisión en persona.
 - ¿La herramienta tiene costo o pide registrarse? No. Es gratuita, no pide registro y los datos que cargás quedan guardados solo en tu navegador.
 - ¿Cuándo conviene revisar la instalación eléctrica? Cuando comprás o alquilás una casa, antes de sumar equipos de mucho consumo (aire acondicionado, horno, termotanque eléctrico), si saltan seguido las térmicas o el interruptor diferencial (disyuntor), si la instalación es vieja o no tiene puesta a tierra, o si te piden un certificado para un trámite o un seguro.
-- ¿En qué zona trabajás? Trabajo en la Ciudad Autónoma de Buenos Aires (CABA), con preferencia en los barrios entre las avenidas Rivadavia y Directorio, de Microcentro a Floresta: Monserrat, Balvanera, Almagro, Caballito, Flores y alrededores. Escribime por WhatsApp con tu barrio y lo que necesitás y coordinamos una visita.
+- ¿En qué zona trabajás? Trabajo en toda la Ciudad Autónoma de Buenos Aires (CABA). Escribime por WhatsApp con tu barrio y lo que necesitás y coordinamos una visita.
 - ¿Qué horarios de atención tenés? Atiendo de lunes a viernes de 10 a 17 h y los sábados de 10 a 14 h. Podés dejar tu consulta por WhatsApp en cualquier momento.
 - ¿Cómo pido un presupuesto? Por WhatsApp. Si usaste la herramienta online, mandame el resumen que genera y te paso un presupuesto detallado sin compromiso.
 

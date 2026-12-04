@@ -39,7 +39,7 @@ for (const part of ['engine', 'data', 'validation.js', 'reference.js']) {
   cpSync(join(ENGINE_DIR, part), join(DIST, 'calc', part), { recursive: true });
 }
 
-const left = walk(DIST).filter((f) => /\.(html|txt|xml|webmanifest|js)$/.test(f) && /%(SITE_URL|WA_[A-Z]+|AREA|HOURS|BARRIOS|PAYMENT)%/.test(readFileSync(f, 'utf8')));
+const left = walk(DIST).filter((f) => /\.(html|txt|xml|webmanifest|js)$/.test(f) && /%(SITE_URL|WA_[A-Z]+|AREA|HOURS|PAYMENT)%/.test(readFileSync(f, 'utf8')));
 if (left.length) {
   console.error('[build] Quedaron marcadores sin reemplazar en:', left.map((f) => relative(DIST, f)));
   process.exit(1);

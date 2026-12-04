@@ -1,24 +1,11 @@
 {
   "name": "Electroins",
-  "whatsappNumber": "5491157555865",
-  "whatsappDisplay": "11-5755-5865",
-  "whatsappIntl": "+54 9 11 5755-5865",
+  "whatsappNumber": "5491158468437",
+  "whatsappDisplay": "11-5846-8437",
+  "whatsappIntl": "+54 9 11 5846-8437",
   "whatsappText": "Hola, quiero consultar sobre una instalación eléctrica.",
   "area": "Ciudad Autónoma de Buenos Aires (CABA)",
   "hours": "Lunes a viernes de 10 a 17 h · Sábados de 10 a 14 h",
-  "neighborhoods": "de Microcentro a Floresta, entre las avenidas Rivadavia y Directorio",
-  "neighborhoodList": [
-    "San Nicolás (Microcentro)",
-    "Monserrat",
-    "Balvanera (Once y Congreso)",
-    "San Cristóbal",
-    "Almagro",
-    "Boedo",
-    "Caballito",
-    "Parque Chacabuco",
-    "Flores",
-    "Floresta"
-  ],
   "priceRange": "Económico",
   "payment": "Efectivo, transferencia bancaria y Mercado Pago"
 }
